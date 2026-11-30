@@ -32199,7 +32199,399 @@
       "transliteration": "DENGDENG, ni ZHE shi ganMA ne",
       "category": "Common Native Slang",
       "generated_at": "2026-11-29T09:28:34.307196"
+    },
+    {
+      "english": "I can take the lead on this.",
+      "chinese": "我来带头推进这件事，",
+      "transliteration": "Wǒ lái dài tóu tuījìn zhè jiàn shì,",
+      "category": "Work & Office",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Could you explain your priorities?",
+      "chinese": "你能说说你的优先级吗？",
+      "transliteration": "Nǐ néng shuō shuō nǐ de yōuxiān jí ma?",
+      "category": "Work & Office",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Let s set clearer boundaries.",
+      "chinese": "我们先把边界说清楚，",
+      "transliteration": "Wǒmen xiān bǎ biānjiè shuō qīngchǔ,",
+      "category": "Work & Office",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "I need an office orientation today.",
+      "chinese": "我今天需要简单熟悉一下办公室流程，",
+      "transliteration": "Wǒ jīntiān xūyào jiǎndān shúxī yíxià bàngōngshì liúchéng,",
+      "category": "Work & Office",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Can we revisit the process?",
+      "chinese": "我们能不能再回头看看流程？",
+      "transliteration": "Wǒmen néng bù néng zài huító kàn kàn liúchéng?",
+      "category": "Work & Office",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "I m stuck, but I m learning fast.",
+      "chinese": "我有点卡住了，不过进步很快，",
+      "transliteration": "Wǒ yǒudiǎn kǎ zhù le, bùguò jìnbù hěn kuài,",
+      "category": "Work & Office",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Which emails should I reply first?",
+      "chinese": "哪些邮件需要我先回，",
+      "transliteration": "Nǎxiē mèilì xūyào wǒ xiān huí,",
+      "category": "Work & Office",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Learn from discomfort, calmly",
+      "chinese": "用平静的心，去学习不舒服",
+      "transliteration": "yòng píngjìng de xīn, qù xuéxí bù shūfu",
+      "category": "Growth",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Make today count, then rest",
+      "chinese": "把今天过扎实，做完就好好休息",
+      "transliteration": "bǎ jīntiān guò zhāshí, zuò wán jiù hǎohāo xiūxi",
+      "category": "Growth",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Turn fear into a small action",
+      "chinese": "把害怕拆成一小步行动",
+      "transliteration": "bǎ hàipà chāi chéng yí xiǎo bù xíngdòng",
+      "category": "Growth",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Say no, protect your focus",
+      "chinese": "学会拒绝，守住你的专注",
+      "transliteration": "xuéhuì jùjué, shǒuzhù nǐ de zhuānzhù",
+      "category": "Growth",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Train your attention like a muscle",
+      "chinese": "把注意力当肌肉来练",
+      "transliteration": "bǎ zhùyìlì dāng jīròu lái liàn",
+      "category": "Growth",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Reframe setbacks as information",
+      "chinese": "别把挫折当结局，把它当线索",
+      "transliteration": "bié bǎ cuòzhé dāng jiéjú, bǎ tā dāng xiànsuǒ",
+      "category": "Growth",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Practice listening, not just speaking",
+      "chinese": "多练听力，你会更快跟上",
+      "transliteration": "duō liàn tīnglì, nǐ huì gèng kuài gēn shàng",
+      "category": "Growth",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Thank you, I noticed your effort",
+      "chinese": "谢谢你，我看见你的用心。",
+      "transliteration": "Xièxie nǐ, wǒ kànjiàn nǐ de yòngxīn.",
+      "category": "Gratitude",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "I feel grateful for your calm presence",
+      "chinese": "我很感恩你带来的安定感。",
+      "transliteration": "Wǒ hěn gǎn’ēn nǐ dàilái de āndìng gǎn.",
+      "category": "Gratitude",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Your timing made a real difference",
+      "chinese": "你的时机刚刚好，真的不一样。",
+      "transliteration": "Nǐ de shíjī gānggānghǎo, zhēn de bú yíyàng.",
+      "category": "Gratitude",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "I’m grateful you didn’t give up",
+      "chinese": "我感恩你没有放弃我。",
+      "transliteration": "Wǒ gǎn’ēn nǐ méiyǒu fàngqì wǒ.",
+      "category": "Gratitude",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Thanks for staying kind under pressure",
+      "chinese": "谢谢你在压力下也保持善意。",
+      "transliteration": "Xièxie nǐ zài yālì xià yě bǎochí shànyì.",
+      "category": "Gratitude",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "I appreciate the way you listened",
+      "chinese": "我很感谢你那样认真听我说。",
+      "transliteration": "Wǒ hěn gǎnxiè nǐ nàiyàng rènzhēn tīng wǒ shuō.",
+      "category": "Gratitude",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Your help saved me time today",
+      "chinese": "今天你帮了我，省了我很多时间。",
+      "transliteration": "Jīntiān nǐ bāng le wǒ, shěng le wǒ hěn duō shíjiān.",
+      "category": "Gratitude",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "I feel faint, I need help",
+      "chinese": "我快要晕倒了, 请帮帮我",
+      "transliteration": "Wo KUAI yao YUN DAO le, qing bang bang wo",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "My chest hurts, it won’t pass",
+      "chinese": "我胸口疼, 一直不缓解",
+      "transliteration": "Wo XIONG kou TENG, yi zhi bu huan jie",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "I can’t breathe through my nose",
+      "chinese": "我鼻子呼吸不了, 好难受",
+      "transliteration": "Wo BI zi HU XI bu liao, hao nan shou",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "My throat is closing, please hurry",
+      "chinese": "我喉咙在收紧, 请快点",
+      "transliteration": "Wo HOU long zai shou jin, qing kuai dian",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "I swallowed a pill, I feel weird",
+      "chinese": "我吞了药片, 我觉得不对劲",
+      "transliteration": "Wo TUN le yao pian, wo jue de bu dui jin",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "I think I’m having heat exhaustion",
+      "chinese": "我可能中暑了, 请帮我降温",
+      "transliteration": "Wo ke neng zhong shu le, qing bang wo jiang wen",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "My skin is burning, what’s happening?",
+      "chinese": "我的皮肤在灼烧, 这是怎么了",
+      "transliteration": "Wo de PI fu zai zhu shao, zhe shi zen me le",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Can I call you tonight?",
+      "chinese": "我今晚可以给你打电话吗？",
+      "transliteration": "Wo JINWAN ke yi gei ni da dianhua ma?",
+      "category": "Friendship",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "I’m here, no need to rush.",
+      "chinese": "我在这儿，别急，慢慢说。",
+      "transliteration": "Wo ZAI ZHE, bie ji, man man shuo.",
+      "category": "Friendship",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Thanks for checking on me.",
+      "chinese": "谢谢你还会惦记我。",
+      "transliteration": "Xie xie ni hai hui dianji wo.",
+      "category": "Friendship",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "You make hard moments bearable.",
+      "chinese": "你让难熬的时刻没那么难。",
+      "transliteration": "Ni rang nan ao de shike mei na me nan.",
+      "category": "Friendship",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "I trust your calm judgment.",
+      "chinese": "我相信你冷静的判断。",
+      "transliteration": "Wo xiangxin ni lengjing de panduan.",
+      "category": "Friendship",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Let’s walk together, just talk.",
+      "chinese": "我们一起散步吧，边走边聊。",
+      "transliteration": "Women yi qi sanbu ba, bian zou bian liao.",
+      "category": "Friendship",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Your laugh lifts my day.",
+      "chinese": "你一笑，我这一天就亮了。",
+      "transliteration": "Ni yi xiao, wo zhe yi tian jiu liang le.",
+      "category": "Friendship",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Write, then let it breathe",
+      "chinese": "写下来，让它慢慢呼吸",
+      "transliteration": "xie xia lai, rang ta man man hu xi",
+      "category": "Inspiration",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Try one question, no pressure",
+      "chinese": "先问自己一个问题，别给自己压力",
+      "transliteration": "xian wen zi ji yi ge wen ti, bie gei zi ji ya li",
+      "category": "Inspiration",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Take notes while it’s fresh",
+      "chinese": "趁灵感还新鲜时，立刻记下来",
+      "transliteration": "chen ling gan hai xin xian shi, li ke ji xia lai",
+      "category": "Inspiration",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Switch scenes, watch ideas move",
+      "chinese": "换个场景，想法就会动起来",
+      "transliteration": "huan ge chang jing, xiang fa jiu hui dong qi lai",
+      "category": "Inspiration",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Let the mess spark creativity",
+      "chinese": "乱也没关系，乱里也可能有灵感",
+      "transliteration": "luan ye mei guan xi, luan li ye ke neng you ling gan",
+      "category": "Inspiration",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Text yourself the thought fast",
+      "chinese": "赶紧给自己发个消息，把想法记住",
+      "transliteration": "gan jin gei zi ji fa ge xiao xi, ba xiang fa ji zhu",
+      "category": "Inspiration",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Look up, the answer may be there",
+      "chinese": "抬头看看，答案可能就在眼前",
+      "transliteration": "tai tou kan kan, da an ke neng zai yan qian",
+      "category": "Inspiration",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "I’ll ask about the price today",
+      "chinese": "我想问一下今天的价格，",
+      "transliteration": "wo xiang wen yixia jintian de jia ge,",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Can I mix items for a deal?",
+      "chinese": "可以把不同商品凑成优惠吗，",
+      "transliteration": "keyi ba butong shangpin cou cheng youhui ma,",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "How long is the sale valid?",
+      "chinese": "促销活动到什么时候，",
+      "transliteration": "cuxiao huodong dao zenshime shihou,",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Any member points or cash back?",
+      "chinese": "有会员积分或返现吗，",
+      "transliteration": "you huiyuan jifen huo fanxian ma,",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Do you have price tiers by quantity?",
+      "chinese": "按数量有阶梯价吗，",
+      "transliteration": "an shuliang you jieti jia ma,",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "What’s the real cost per month?",
+      "chinese": "按月算总共多少钱，",
+      "transliteration": "an yue suan zonggong duo shao qian,",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Let me see the receipt first",
+      "chinese": "我先看看小票，",
+      "transliteration": "wo xian kankan xiaopiao,",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "Today, I forgive my own pace.",
+      "chinese": "今天，我也原谅自己的节奏。",
+      "transliteration": "Jīntiān, wǒ yě yuánliàng zìjǐ de jiézòu.",
+      "category": "Happiness",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "I pick one thing to celebrate.",
+      "chinese": "我就挑一件事来庆祝。",
+      "transliteration": "Wǒ jiù tiāo yī jiàn shì lái qìngzhù.",
+      "category": "Happiness",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "I let silence help me reset.",
+      "chinese": "我允许沉默帮我重启。",
+      "transliteration": "Wǒ yǔnxǔ chénmò bāng wǒ chóngqǐ.",
+      "category": "Happiness",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "My joy can coexist with hard days.",
+      "chinese": "我的快乐也能和难日子并存。",
+      "transliteration": "Wǒ de kuàilè yě néng hé nán rìzi bìngcún.",
+      "category": "Happiness",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "I drink water, and I care.",
+      "chinese": "我喝口水，也是在照顾自己。",
+      "transliteration": "Wǒ hē kǒu shuǐ, yě shì zài zhàogù zìjǐ.",
+      "category": "Happiness",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "I warm my hands, feel present.",
+      "chinese": "我搓热双手，感受当下。",
+      "transliteration": "Wǒ cuōrè shuāngshǒu, gǎnshòu dāngxià.",
+      "category": "Happiness",
+      "generated_at": "2026-11-30T10:38:00.491028"
+    },
+    {
+      "english": "I stop comparing, I choose kindness.",
+      "chinese": "我不再比较，我选择温柔。",
+      "transliteration": "Wǒ bù zài bǐjiào, wǒ xuǎnzé wēnróu.",
+      "category": "Happiness",
+      "generated_at": "2026-11-30T10:38:00.491028"
     }
   ],
-  "last_updated": "2026-11-29T09:28:34.307196"
+  "last_updated": "2026-11-30T10:38:00.491028"
 }
