@@ -33375,7 +33375,399 @@
       "transliteration": "nǐ hòu miàn yǒu shén me dì biāo ma?",
       "category": "Asking for Directions",
       "generated_at": "2026-12-02T23:24:28.550531"
+    },
+    {
+      "english": "I unclench, then exhale.",
+      "chinese": "我放松肌肉，然后呼气。",
+      "transliteration": "Wo FANG-song JI-rou, Ran-hou HU-qi.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "My breath leads the pace.",
+      "chinese": "我的呼吸带着节奏。",
+      "transliteration": "Wo de HU-xi dai-zhe JIE-zou.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "I make room for ease.",
+      "chinese": "我给轻松留一点空间。",
+      "transliteration": "Wo gei qing-song liu yi dian kong-jian.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Let my mind come home.",
+      "chinese": "让我的心思回到安宁。",
+      "transliteration": "Rang wo de xin-si hui dao an-ning.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Right now, I feel steady.",
+      "chinese": "此刻，我很稳。",
+      "transliteration": "Ci-ke, wo hen wen.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "I soften my focus gently.",
+      "chinese": "我轻轻放柔注意力。",
+      "transliteration": "Wo qing-qing fang-rou zhu-yi-li.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "No need to rush today.",
+      "chinese": "今天不必赶。",
+      "transliteration": "Jin-tian bu-bi gan.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Keep showing up for yourself, daily.",
+      "chinese": "每天为自己继续出现。",
+      "transliteration": "MEI tian WEI zi ji JIN xu CHU xian",
+      "category": "Perseverance",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Write it again, slower this time.",
+      "chinese": "再写一遍，慢一点。",
+      "transliteration": "ZAI xie yi bian, MAN yi dian",
+      "category": "Perseverance",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Don’t rage at errors, learn from them.",
+      "chinese": "别对错误发火，从中吸取经验。",
+      "transliteration": "BIE dui cuo wu fa huo, CONG zhong XI qu jing yan",
+      "category": "Perseverance",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Practice beats waiting, start now.",
+      "chinese": "练习胜过等待，现在就开始。",
+      "transliteration": "LIAN xi sheng guo deng dai, XIAN zai jiu kai shi",
+      "category": "Perseverance",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Even boring drills build real momentum.",
+      "chinese": "无聊的练习也能积累动力。",
+      "transliteration": "WU liao de lian xi ye neng ji lei dong li",
+      "category": "Perseverance",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Take a breath, then do the next.",
+      "chinese": "先深呼吸，再做下一步。",
+      "transliteration": "XIAN shen hu xi, ZAI zuo xia yi bu",
+      "category": "Perseverance",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Small practice, big confidence later.",
+      "chinese": "小练习带来之后的大自信。",
+      "transliteration": "XIAO lian xi dai lai zhi hou de da zi xin",
+      "category": "Perseverance",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Which exit is for arrivals?",
+      "chinese": "到达区从哪个出口出去？",
+      "transliteration": "Dào dá qū cóng nǎ ge chū kǒu chū qù?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "I’m here for my pickup.",
+      "chinese": "我来接人，人在这儿吗？",
+      "transliteration": "Wǒ lái jiē rén, zài zhèr ma?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Where is the ATM in terminal?",
+      "chinese": "航站楼里哪里有自动取款机？",
+      "transliteration": "Háng zhàn lóu lǐ nǎ lǐ yǒu zì dòng qǔ kuǎn jī?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Can I buy a transit SIM?",
+      "chinese": "我能在这里买临时电话卡吗？",
+      "transliteration": "Wǒ néng zài zhèlǐ mǎi lín shí diàn huà kǎ ma?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Do you have free Wi‑Fi here?",
+      "chinese": "这里有免费的Wi-Fi吗？",
+      "transliteration": "Zhèlǐ yǒu miǎn fèi de Wi-Fi ma?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "How long is the immigration line?",
+      "chinese": "入境那边排队要多久？",
+      "transliteration": "Rù jìng nà biān pái duì yào duō jiǔ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Is there a currency exchange desk?",
+      "chinese": "有兑换外币的窗口吗？",
+      "transliteration": "Yǒu duì huàn wài bì de chuāng kǒu ma?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Start now, not later today",
+      "chinese": "现在就开始，别等到以后。",
+      "transliteration": "XianZAI JIU KAI SHI, BIE DENG DAO yi hou.",
+      "category": "Motivation",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Give your future self momentum",
+      "chinese": "为将来的你加点动力。",
+      "transliteration": "Wei jiang lai de ni jia dian dong LI.",
+      "category": "Motivation",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Text one Chinese sentence today",
+      "chinese": "今天就发一条中文短信吧。",
+      "transliteration": "Jin TIAN JIU FA yi TIAO ZHONG WEN DUAN XIN BA.",
+      "category": "Motivation",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Make a tiny promise, keep it",
+      "chinese": "给自己一个小承诺，兑现它。",
+      "transliteration": "GEI Zi ji yi ge xiao CHENG NUO, XIAN ZHENG TA.",
+      "category": "Motivation",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "When bored, switch to speaking",
+      "chinese": "无聊就改练口语，马上开动力。",
+      "transliteration": "Wu Liao JIU GAI Lian KOU YU, Ma SHANG KAI dong LI.",
+      "category": "Motivation",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Confidently use one new phrase",
+      "chinese": "大胆用一句新的表达。",
+      "transliteration": "DA DAN YONG yi JU xin de BIAO DA.",
+      "category": "Motivation",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Turn pressure into focused practice",
+      "chinese": "把压力变成专注练习。",
+      "transliteration": "Ba Ya LI bian cheng zhuan ZHU lian XI.",
+      "category": "Motivation",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Let’s plan the first week together.",
+      "chinese": "我们先把第一周定下来吧。",
+      "transliteration": "Women xian ba di yi zhou ding xia lai ba.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "What’s the next milestone after that?",
+      "chinese": "那之后的下一個里程碑是什么？",
+      "transliteration": "Na zhi hou de xia yi ge li cheng bei shi shen me?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Can we adjust for your workload?",
+      "chinese": "我们能根据你的工作量做调整吗？",
+      "transliteration": "Women neng gen ju ni de gong zuo liang zuo tiao zheng ma?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Let’s set a quick daily routine.",
+      "chinese": "我们定个简短的日常流程吧。",
+      "transliteration": "Women ding ge jian duan de ri chang liu cheng ba.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "How will we track progress?",
+      "chinese": "我们用什么方式跟踪进度？",
+      "transliteration": "Women yong shen me fang shi gen zong jin du?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Who checks in each Monday?",
+      "chinese": "每个周一谁来做例行沟通？",
+      "transliteration": "Mei ge zhou yi shui lai zuo li xing gou tong?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Let’s agree on decision rules.",
+      "chinese": "我们先说清楚怎么做决定。",
+      "transliteration": "Women xian shuo qing chu zen me zuo jue ding.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Spring Festival, we clean the house",
+      "chinese": "春节前先大扫除，把霉气扫走",
+      "transliteration": "ChunJie Qian Xian da SaoChu, ba meiQi sao Zou",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "We write our name on red cards",
+      "chinese": "新年红包里塞压岁钱, 也会写祝福小字",
+      "transliteration": "XinNian HongBao Li Sai yaSui Qian, ye hui xie zhuFu xiao Zi",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "We eat fish for more than one reason",
+      "chinese": "年夜饭吃鱼, 寓意年年有余",
+      "transliteration": "NianYe Fan Chi Yu, yuYi nian nian you Yu",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Everyone says the blessing, face to face",
+      "chinese": "过年见面先说吉祥话, 祝你万事如意",
+      "transliteration": "Guo Nian jianMian xian shuo jiXiang hua, zhu ni wan Shi ruYi",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "On Dragon Boat, we wear rope bracelets",
+      "chinese": "端午节系五彩绳, 祈求平安避邪",
+      "transliteration": "DuanWu Jie xi wuCai sheng, qiQiu pingAn biXie",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "We drink sweet rice wine at festivals",
+      "chinese": "过节会喝米酒, 甜甜的很暖",
+      "transliteration": "Guo Jie hui he MiJiu, tian tian de hen nuan",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "At Mid-Autumn, we share pomelo",
+      "chinese": "中秋夜吃柚子, 盼团圆和顺",
+      "transliteration": "ZhongQiu Ye chi YouZi, pan tuanYuan he Shun",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "I can start messy, then improve",
+      "chinese": "我可以先乱一点，再慢慢变好",
+      "transliteration": "Wǒ kěyǐ xiān luàn yìdiǎn, zài mànman biàn hǎo",
+      "category": "Confidence",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "My confidence is growing right now",
+      "chinese": "我的自信正在现在增长",
+      "transliteration": "Wǒ de zìxìn zhèngzài xiànzài zēngzhǎng",
+      "category": "Confidence",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "I speak, then learn from reactions",
+      "chinese": "我先说出来，再根据反应调整",
+      "transliteration": "Wǒ xiān shuō chūlái, zài gēnjù fǎnyìng tiáozhěng",
+      "category": "Confidence",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "I don’t need permission to be bold",
+      "chinese": "我不需要别人点头才敢大胆说",
+      "transliteration": "Wǒ bù xūyào biéren diǎntóu cái gǎn dàdǎn shuō",
+      "category": "Confidence",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Even awkward is still progress",
+      "chinese": "尴尬也算进步",
+      "transliteration": "Gāngà yě suàn jìnbù",
+      "category": "Confidence",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "I show up as I am",
+      "chinese": "我就以我自己的样子出现",
+      "transliteration": "Wǒ jiù yǐ wǒ zìjǐ de yàngzi chūxiàn",
+      "category": "Confidence",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "I can handle silence in a talk",
+      "chinese": "我能撑住聊天里的沉默",
+      "transliteration": "Wǒ néng chēngzhù liáotiān lǐ de chénmò",
+      "category": "Confidence",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "I agree, and here's why.",
+      "chinese": "我同意，而且我有理由。",
+      "transliteration": "Wo TONGYI, ERQIE WO YOU LIYOU.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Good point, but I disagree.",
+      "chinese": "说得不错，不过我不同意。",
+      "transliteration": "SHUO DE BUCUO, BU GUO WO BU TONGYI.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Yes, that's exactly my view.",
+      "chinese": "对，这正是我的看法。",
+      "transliteration": "DUl, ZHE ZHENGSHI WO DE KANFA.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "I’m not convinced yet, sorry.",
+      "chinese": "我还没被说服呢，抱歉。",
+      "transliteration": "Wo HAI MEI BEI SHUOFU NE, BAOQIAN.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "I see the benefit, still no.",
+      "chinese": "我看得出好处，不过我还是不赞同。",
+      "transliteration": "Wo KAN DE CHU HAOCHU, BU GUO WO HAI SHI BU ZANTONG.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Let’s keep it simple, agreed?",
+      "chinese": "我们就简单点吧，同意吗？",
+      "transliteration": "Women Jiu JIANDAN DIAN BA, TONGYI MA?",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "I disagree, but not strongly.",
+      "chinese": "我不同意，但我不太坚持。",
+      "transliteration": "Wo BU TONGYI, DAN WO BU TAO JIANCHI.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T03:43:14.659651"
     }
   ],
-  "last_updated": "2026-12-02T23:24:28.550531"
+  "last_updated": "2026-12-04T03:43:14.659651"
 }
