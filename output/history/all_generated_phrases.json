@@ -33767,7 +33767,399 @@
       "transliteration": "Wo BU TONGYI, DAN WO BU TAO JIANCHI.",
       "category": "Agreeing & Disagreeing",
       "generated_at": "2026-12-04T03:43:14.659651"
+    },
+    {
+      "english": "Speak hope, not doubt today",
+      "chinese": "今天说希望别说怀疑",
+      "transliteration": "JIN TIEN SHUO Xi WANG bie SHUO Huai YI",
+      "category": "Positive Life",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Keep a small win streak",
+      "chinese": "坚持小小的胜利节奏",
+      "transliteration": "JIAN CHI xiao xiao de SHENG LI Jie ZOU",
+      "category": "Positive Life",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Choose calm, even when busy",
+      "chinese": "忙也要选择平静",
+      "transliteration": "MANG ye YAO XUAN ZE PING JING",
+      "category": "Positive Life",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Call someone, break the silence",
+      "chinese": "给朋友打个电话，打破沉默",
+      "transliteration": "GEI PENG YOU da GE dian hua, da PO CHEN MO",
+      "category": "Positive Life",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Turn your thoughts into action",
+      "chinese": "把想法落到行动上",
+      "transliteration": "BA XIANG FA luo dao Xing DONG shang",
+      "category": "Positive Life",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Set a kinder standard for you",
+      "chinese": "对自己定更温柔的标准",
+      "transliteration": "DUI Zi JI dING GENG WEN ROU de Biao Zhun",
+      "category": "Positive Life",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Practice bravery in tiny steps",
+      "chinese": "用小步练习勇敢",
+      "transliteration": "YONG xiao BU Lian XI Yong GAN",
+      "category": "Positive Life",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Rewrite your routine, differently.",
+      "chinese": "把日常改一改，换个走法。",
+      "transliteration": "bǎ rìcháng gǎi yí gǎi, huàn gè zǒufǎ.",
+      "category": "Creativity",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Use contrast, make it pop.",
+      "chinese": "用对比说话，画面就醒了。",
+      "transliteration": "yòng duìbǐ shuōhuà, huàmiàn jiù xǐng le.",
+      "category": "Creativity",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Translate a feeling into words.",
+      "chinese": "把感受翻译成句子。",
+      "transliteration": "bǎ gǎnshòu fānyì chéng jùzi.",
+      "category": "Creativity",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Name the smallest surprising detail.",
+      "chinese": "先说一个最小的惊喜细节。",
+      "transliteration": "xiān shuō yí gè zuì xiǎo de jīngxǐ xìjié.",
+      "category": "Creativity",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Turn boredom into a new hobby.",
+      "chinese": "无聊也能长出新爱好。",
+      "transliteration": "wúliáo yě néng zhǎo chū xīn àihào.",
+      "category": "Creativity",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Say it as a rumor, try it.",
+      "chinese": "用传闻的口气讲一句试试。",
+      "transliteration": "yòng chuánwén de kǒuqì jiǎng yí jù shìshì.",
+      "category": "Creativity",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Give your idea a character.",
+      "chinese": "让你的想法有个角色。",
+      "transliteration": "ràng nǐ de xiǎngfǎ yǒu gè juésè.",
+      "category": "Creativity",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Could we get water, please?",
+      "chinese": "可以给我们点水吗？",
+      "transliteration": "Kěyǐ gěi wǒmen diǎn shuǐ ma?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Is there a kids portion?",
+      "chinese": "有适合小朋友的分量吗？",
+      "transliteration": "Yǒu shìhé xiǎo péngyou de fēnliàng ma?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "We want to split a meal.",
+      "chinese": "我们想一起分着吃一份可以吗？",
+      "transliteration": "Wǒmen xiǎng yìqǐ fēn zhe chī yí fèn kěyǐ ma?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Do you have soup of the day?",
+      "chinese": "今天有例汤吗？",
+      "transliteration": "Jīntiān yǒu lì tàng ma?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "What’s the rice option?",
+      "chinese": "米饭可以换成别的吗？",
+      "transliteration": "Mǐfàn kěyǐ huàn chéng bié de ma?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Can I order without garlic?",
+      "chinese": "蒜可以不放吗？",
+      "transliteration": "Suàn kěyǐ bù fàng ma?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Is there a hot pot here?",
+      "chinese": "你们这里有火锅吗？",
+      "transliteration": "Nǐmen zhèlǐ yǒu huǒguō ma?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Welcome, let's celebrate together",
+      "chinese": "欢迎啊，我们一起庆祝吧",
+      "transliteration": "Huān yíng a, wǒmen yìqǐ qìngzhù ba",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Today we raise a bigger toast",
+      "chinese": "今天我们再干一杯吧",
+      "transliteration": "Jīntiān wǒmen zài gān yì bēi ba",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Your speech was amazing, really",
+      "chinese": "你刚才的讲话太棒了",
+      "transliteration": "Nǐ gāngcái de jiǎnghuà tài bàng le",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Thanks for inviting me, seriously",
+      "chinese": "谢谢你邀请我，真的",
+      "transliteration": "Xièxie nǐ yāoqǐng wǒ, zhēn de",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "I brought fruit for everyone",
+      "chinese": "我带了水果给大家",
+      "transliteration": "Wǒ dài le shuǐguǒ gěi dàjiā",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Can we start with the cake?",
+      "chinese": "蛋糕先切吗",
+      "transliteration": "Dàn gāo xiān qiē ma",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Do you want me to light candles?",
+      "chinese": "你要我点蜡烛吗",
+      "transliteration": "Nǐ yào wǒ diǎn làzhú ma",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Celebrate the work, not just outcomes",
+      "chinese": "把努力也一起庆祝，不只看结果",
+      "transliteration": "bǎ nǔlì yě yìqǐ qìngzhù, bù zhǐ kàn jiéguǒ",
+      "category": "Success",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Your breakthrough starts with one decision",
+      "chinese": "突破往往从一个决定开始",
+      "transliteration": "tūpò wǎngwǎng cóng yí gè juédìng kāishǐ",
+      "category": "Success",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Make it real, then make it better",
+      "chinese": "先把它做出来，再把它改得更好",
+      "transliteration": "xiān bǎ tā zuò chūlái, zài bǎ tā gǎi dé gèng hǎo",
+      "category": "Success",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Slow is smooth, smooth is strong",
+      "chinese": "慢一点也没关系，稳了就会赢",
+      "transliteration": "màn yídiǎn yě méi guānxi, wěn le jiù huì yíng",
+      "category": "Success",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Keep showing up, even unexcited",
+      "chinese": "就算没那么兴奋，也要继续出现",
+      "transliteration": "jiùsuàn méi nàme xīngfèn, yě yào jìxù chūxiàn",
+      "category": "Success",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Turn fear into a useful checklist",
+      "chinese": "把害怕写成清单，一条条做",
+      "transliteration": "bǎ hàipà xiě chéng qīngdān, yì tiáo tiáo zuò",
+      "category": "Success",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Say yes to feedback, immediately",
+      "chinese": "立刻接受反馈，然后马上调整",
+      "transliteration": "lìkè jiēshòu fǎnkuì, ránhòu mǎshàng tiáozhěng",
+      "category": "Success",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Tea ready, come sit with me.",
+      "chinese": "茶好了，过来和我坐会儿。",
+      "transliteration": "Chá hǎo le, guò lái hé wǒ zuò huìr.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Shoes off, please, inside.",
+      "chinese": "进来就把鞋脱了吧。",
+      "transliteration": "Jìn lái jiù bǎ xié tuō le ba.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "I dusted the shelves this morning.",
+      "chinese": "我今天早上把架子擦干净了。",
+      "transliteration": "Wǒ jīntiān zǎoshang bǎ jiàzi cā gānjìng le.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Want help folding laundry together?",
+      "chinese": "一起把衣服叠起来吗？",
+      "transliteration": "Yìqǐ bǎ yīfu dié qǐ lái ma?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Let s air out the living room.",
+      "chinese": "咱们把客厅通通风吧。",
+      "transliteration": "Zánmen bǎ kètīng tōngtōng fēng ba.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "I set out bowls for everyone.",
+      "chinese": "我把每个人的碗都摆好了。",
+      "transliteration": "Wǒ bǎ měi gèrén de wǎn dōu bǎi hǎo le.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "The sink s fixed, finally!",
+      "chinese": "水槽终于修好了！",
+      "transliteration": "Shuǐcáo zhōngyú xiū hǎo le!",
+      "category": "Family & Home",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Want to go Dutch on this?",
+      "chinese": "这顿我们AA吧？",
+      "transliteration": "Zhè dùn wǒmen AA ba?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Let’s try that hidden ramen spot.",
+      "chinese": "我们去吃那家小众拉面吧。",
+      "transliteration": "Wǒmen qù chī nà jiā xiǎo zhòng lā miàn ba.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Meet halfway, I’ll be there.",
+      "chinese": "我们在中间碰面吧，我会到的。",
+      "transliteration": "Wǒmen zài zhōngjiān pèng miàn ba, wǒ huì dào de.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "No phones, just us tonight.",
+      "chinese": "今晚别看手机了，就我们两个人。",
+      "transliteration": "Jīn wǎn bié kàn shǒujī le, jiù wǒmen liǎng gè rén.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "I’m craving your kind of date.",
+      "chinese": "我就想来点像你这样安排的约会。",
+      "transliteration": "Wǒ jiù xiǎng lái diǎn xiàng nǐ zhèyàng ānpái de yuēhuì.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Come with me, it’s perfect.",
+      "chinese": "跟我走吧，这地方太合适了。",
+      "transliteration": "Gēn wǒ zǒu ba, zhè dìfāng tài héshì le.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Tell me three things you love.",
+      "chinese": "你跟我说说你最喜欢的三件事。",
+      "transliteration": "Nǐ gēn wǒ shuō shuō nǐ zuì xǐhuān de sān jiàn shì.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Assume good intentions, then act kindly.",
+      "chinese": "先理解他们的善意，再用善良回应。",
+      "transliteration": "Xian liě jie tāmen de shànyì, zài yòng shànliáng huíyìng.",
+      "category": "Kindness",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Speak up, but keep it gentle.",
+      "chinese": "你可以站出来, 但语气要温柔。",
+      "transliteration": "Nǐ kěyǐ zhàn chūlái, dàn yǔqì yào wēnróu.",
+      "category": "Kindness",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Make space for differences, kindly.",
+      "chinese": "给彼此留点余地, 善意也要有界限。",
+      "transliteration": "Gěi bǐcǐ liú diǎn yúdì, shàn yì yě yào yǒu jièxiàn.",
+      "category": "Kindness",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Return the favor, not the favor’s weight.",
+      "chinese": "把善意还回去, 别让对方有负担。",
+      "transliteration": "Bǎ shànyì huán huīqù, bié ràng duìfāng yǒu fùdān.",
+      "category": "Kindness",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Let it slide, we all mess up.",
+      "chinese": "算了吧, 大家都会犯错。",
+      "transliteration": "Suàn le ba, dàjiā dōu huì fàncuò.",
+      "category": "Kindness",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "If you’re wrong, repair it fast.",
+      "chinese": "错了就快点补救, 用行动说明。",
+      "transliteration": "Cuò le jiù kuài diǎn bǔjiù, yòng xíngdòng shuōmíng.",
+      "category": "Kindness",
+      "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "Notice effort, not just outcomes.",
+      "chinese": "看见用心, 别只盯着结果。",
+      "transliteration": "Kànjiàn yòngxīn, bié zhǐ dīngzhe jiéguǒ.",
+      "category": "Kindness",
+      "generated_at": "2026-12-05T09:48:23.949462"
     }
   ],
-  "last_updated": "2026-12-04T03:43:14.659651"
+  "last_updated": "2026-12-05T09:48:23.949462"
 }
