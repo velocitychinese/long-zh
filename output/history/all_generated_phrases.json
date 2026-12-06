@@ -34159,7 +34159,399 @@
       "transliteration": "Kànjiàn yòngxīn, bié zhǐ dīngzhe jiéguǒ.",
       "category": "Kindness",
       "generated_at": "2026-12-05T09:48:23.949462"
+    },
+    {
+      "english": "I do it scared, anyway.",
+      "chinese": "我害怕也照做。",
+      "transliteration": "Wǒ HÀIPA YE ZHAOZUO.",
+      "category": "Strength",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "I choose resilience over comfort.",
+      "chinese": "我选择韧性而不是舒适。",
+      "transliteration": "Wǒ Xuǎnzé RÈNXÌng Ér Búshì SHŪSHÌ.",
+      "category": "Strength",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "My strength is steady, not loud.",
+      "chinese": "我的力量很稳，不靠喧闹。",
+      "transliteration": "Wǒ de LÌLIANG HEN WĚN, BÚ KAO XuāNÀO.",
+      "category": "Strength",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "I can pause, then respond well.",
+      "chinese": "我可以先停一下，再好好回应。",
+      "transliteration": "Wǒ Kěyǐ XIĀN TÍng Yīxià, ZÀI HǍOHǎo Huíyìng.",
+      "category": "Strength",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "I learn from mistakes without shame.",
+      "chinese": "我从错误里学会成长，不用羞愧。",
+      "transliteration": "Wǒ Cóng Cuòwù Lǐ Xuéhuì Chéngzhǎng, BúYòng Xiūkuì.",
+      "category": "Strength",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "I keep going when plans change.",
+      "chinese": "计划变了，我也继续向前。",
+      "transliteration": "Jìhuà Biànle, Wǒ Yě Jìxù Xiàng Qián.",
+      "category": "Strength",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "I ask what I truly need.",
+      "chinese": "我问自己真正需要什么。",
+      "transliteration": "Wǒ Wèn Zìjǐ Zhēnzhèng Xūyào Shénme.",
+      "category": "Strength",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "I believe better days exist.",
+      "chinese": "我相信更好的日子真的存在。",
+      "transliteration": "Wǒ xiāngxìn gèng hǎo de rìzi zhēn de cúnzài.",
+      "category": "Hope",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Hope, even when I feel stuck.",
+      "chinese": "我还能带着希望继续走下去。",
+      "transliteration": "Wǒ hái néng dài zhe xīwàng jìxù zǒu xià qù.",
+      "category": "Hope",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "I’ll keep my heart open.",
+      "chinese": "我会让心保持开放。",
+      "transliteration": "Wǒ huì ràng xīn bǎochí kāifàng.",
+      "category": "Hope",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Small kindnesses add up to hope.",
+      "chinese": "一点点善意会慢慢积出希望。",
+      "transliteration": "Yìdiǎn diǎn shànyì huì màn man jī chū xīwàng.",
+      "category": "Hope",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "I can hope without forcing it.",
+      "chinese": "我不必逼自己也能抱着希望。",
+      "transliteration": "Wǒ bù bì bī zìjǐ yě néng bào zhe xīwàng.",
+      "category": "Hope",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "When it hurts, I still hope.",
+      "chinese": "就算很痛，我也不会放弃希望。",
+      "transliteration": "Jiù suàn hěn tòng, wǒ yě bù huì fàngqì xīwàng.",
+      "category": "Hope",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Hope makes room for possibilities.",
+      "chinese": "希望会给可能性留出空间。",
+      "transliteration": "Xīwàng huì gěi kěnéngxìng liúchū kōngjiān.",
+      "category": "Hope",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Can I pay without cash?",
+      "chinese": "我能不用现金付款吗？",
+      "transliteration": "Wǒ néng búyòng xiànjīn fùkuǎn ma?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "How do I deposit by app?",
+      "chinese": "我用手机转账怎么存钱？",
+      "transliteration": "Wǒ yòng shǒujī zhuǎnzhàng zěnme cún qián?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "What ID do you need for cash?",
+      "chinese": "取现需要带什么证件？",
+      "transliteration": "Qǔxiàn xūyào dài shénme zhèngjiàn?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Is my money insured here?",
+      "chinese": "你们这儿的存款有保障吗？",
+      "transliteration": "Nǐmen zhèr de cúnkuǎn yǒu bǎozhàng ma?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Can I set up automatic savings?",
+      "chinese": "我可以自动存一笔钱吗？",
+      "transliteration": "Wǒ kěyǐ zìdòng cún yì bǐ qián ma?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "How do I apply for a debit card?",
+      "chinese": "我怎么申请借记卡？",
+      "transliteration": "Wǒ zěnme shēnqǐng jièjì kǎ?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Does my account support Apple Pay?",
+      "chinese": "我的卡能用 Apple Pay 吗？",
+      "transliteration": "Wǒ de kǎ néng yòng Apple Pay ma?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Is this medication for pain or fever?",
+      "chinese": "这药是治疼痛还是退烧的？",
+      "transliteration": "Zhe YAO shi zhi TENG tong hai shi tui SHAO de?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Do I need a doctor visit first?",
+      "chinese": "我先看医生再拿药吗？",
+      "transliteration": "Wo xian kan YI sheng zai na YAO ma?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Do you have the same medicine here?",
+      "chinese": "你们这儿有同款药吗？",
+      "transliteration": "Ni MEN zhe er you tong KUAN YAO ma?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Is there a liquid version available?",
+      "chinese": "有药水或口服液吗？",
+      "transliteration": "You YAO shui huo kou FU ye ma?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Can I open it and smell check?",
+      "chinese": "我能先打开闻一下吗？",
+      "transliteration": "Wo NENG xian da kai wen yi xia ma?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "What should I do if it spills?",
+      "chinese": "洒出来了我该怎么办？",
+      "transliteration": "Sa chu lai le wo gai zen me ban?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Is it okay to take with my vitamins?",
+      "chinese": "和我的维生素一起吃可以吗？",
+      "transliteration": "He wo de wei SHENG su yi qi chi ke yi ma?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Lock in your target, then breathe",
+      "chinese": "先定目标，然后深呼吸",
+      "transliteration": "xiān dìng mùbiāo, ránhòu shēn hūxī",
+      "category": "Purpose",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Turn your goal into a plan",
+      "chinese": "把目标变成一个计划",
+      "transliteration": "bǎ mùbiāo biàn chéng yí gè jìhuà",
+      "category": "Purpose",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Make it specific, not just wishful",
+      "chinese": "让它具体点，不要只停留在愿望",
+      "transliteration": "ràng tā jùtǐ diǎn, búyào zhǐ tíngliú zài yuànwàng",
+      "category": "Purpose",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Choose one win for this week",
+      "chinese": "这周先挑一个小胜利",
+      "transliteration": "zhè zhōu xiān tiāo yí gè xiǎo shènglì",
+      "category": "Purpose",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "What would success look like today",
+      "chinese": "今天的成功长什么样",
+      "transliteration": "jīntiān de chénggōng zhǎng shénme yàng",
+      "category": "Purpose",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Say it out loud, I will do it",
+      "chinese": "把目标说出来，我会做到",
+      "transliteration": "bǎ mùbiāo shuō chūlái, wǒ huì zuòdào",
+      "category": "Purpose",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Protect time, protect your goal",
+      "chinese": "保住时间，也保住你的目标",
+      "transliteration": "bǎozhù shíjiān, yě bǎozhù nǐ de mùbiāo",
+      "category": "Purpose",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "I’m letting myself rest, no guilt.",
+      "chinese": "我允许自己休息，毫无愧疚。",
+      "transliteration": "Wǒ yǔnxǔ zìjǐ xiūxi, háo wú kuìjiù.",
+      "category": "Joy",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Coffee smells like a lucky start.",
+      "chinese": "咖啡味道像幸运的开始。",
+      "transliteration": "Kāfēi wèidào xiàng xìngyùn de kāishǐ.",
+      "category": "Joy",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "I step outside, my mood lifts.",
+      "chinese": "我走到外面，心情就上来了。",
+      "transliteration": "Wǒ zǒu dào wàimian, xīnqíng jiù shànglái le.",
+      "category": "Joy",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "I dance for one song at home.",
+      "chinese": "我在家跳一支歌的舞。",
+      "transliteration": "Wǒ zài jiā tiào yī zhī gē de wǔ.",
+      "category": "Joy",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "I’m proud I did what matters.",
+      "chinese": "我为我做了重要的事感到自豪。",
+      "transliteration": "Wǒ wèi wǒ zuò le zhòngyào de shì gǎndào zìháo.",
+      "category": "Joy",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "A warm shower feels like reset.",
+      "chinese": "热水澡像给自己重启一样。",
+      "transliteration": "Rèshuǐ zǎo xiàng gěi zìjǐ zhòngqǐ yíyàng.",
+      "category": "Joy",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "I text a friend, just because.",
+      "chinese": "我给朋友发消息，就因为我想。",
+      "transliteration": "Wǒ gěi péngyou fā xiāoxiù, jiù yīnwèi wǒ xiǎng.",
+      "category": "Joy",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Can I get a city map?",
+      "chinese": "我能要一份城市地图吗？",
+      "transliteration": "Wǒ néng yào yí fèn chéngshì dìtú ma?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Is there an airport shuttle?",
+      "chinese": "你们有去机场的接驳车吗？",
+      "transliteration": "Nǐmen yǒu qù jīchǎng de jiēbó chē ma?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "I need an iron, please.",
+      "chinese": "我想借用一下熨斗，可以吗？",
+      "transliteration": "Wǒ xiǎng jièyòng yíxià yùdǒu, kěyǐ ma?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Could I have extra hangers?",
+      "chinese": "请问能给我多几只衣架吗？",
+      "transliteration": "Qǐngwèn néng gěi wǒ duō jǐ zhī yījià ma?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "How do I control the AC?",
+      "chinese": "空调怎么调？",
+      "transliteration": "Kōngtiáo zěnme tiáo?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "The room feels a bit too hot.",
+      "chinese": "房间有点太热了。",
+      "transliteration": "Fángjiān yǒudiǎn tài rè le.",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Do you have late-night room service?",
+      "chinese": "你们晚上还能送餐到房间吗？",
+      "transliteration": "Nǐmen wǎnshang hái néng sòngcān dào fángjiān ma?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Breathe, then brace my core.",
+      "chinese": "呼一口气，再收紧核心。",
+      "transliteration": "Hū yì kōu qì, zài shōu jǐn hé xīn.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Let my knees track my toes.",
+      "chinese": "膝盖跟着脚尖走。",
+      "transliteration": "Xī gài gēn zhe jiǎo jiān zǒu.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Slow reps, smooth control.",
+      "chinese": "慢一点，动作要稳。",
+      "transliteration": "Màn yí diǎn, dòng zuò yào wěn.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Lighten the weight, nail the form.",
+      "chinese": "重量放轻一点，把动作做标准。",
+      "transliteration": "Zhòng liàng fàng qīng yì diǎn, bǎ dòng zuò zuò biāo zhǔn.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Finish with a short cooldown walk.",
+      "chinese": "最后走两分钟放松。",
+      "transliteration": "Zuì hòu zǒu liǎng fēn zhōng fàng sōng.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "Hydrate with every break.",
+      "chinese": "每次休息都喝几口水。",
+      "transliteration": "Měi cì xiū xi đều hē jǐ kǒu shuǐ.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-06T09:30:11.681812"
+    },
+    {
+      "english": "I swap screens for movement.",
+      "chinese": "我把刷屏换成动一动。",
+      "transliteration": "Wǒ bǎ shuā píng huàn chéng yì dòng yì dòng.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-06T09:30:11.681812"
     }
   ],
-  "last_updated": "2026-12-05T09:48:23.949462"
+  "last_updated": "2026-12-06T09:30:11.681812"
 }
