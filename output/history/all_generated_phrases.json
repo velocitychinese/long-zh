@@ -35727,7 +35727,399 @@
       "transliteration": "Bǎ zuòyè gǎichéng rìcháng jùzi, lìkè néng yòng.",
       "category": "Self Improvement",
       "generated_at": "2026-12-09T13:40:25.562733"
+    },
+    {
+      "english": "Breathe in, shoulders drop, smile.",
+      "chinese": "吸气，肩膀放下，微笑。",
+      "transliteration": "XĪ QI, jiān bǎng fàng xià, wēi xiào.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Look up, feel your feet steady.",
+      "chinese": "抬头看看，感受脚底很稳。",
+      "transliteration": "TÁI TÓU kàn kan, gǎn shòu jiǎo dǐ hěn wěn.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Soften your grip on the phone.",
+      "chinese": "放松手里的手机抓得太紧。",
+      "transliteration": "Fàng sōng shǒu lǐ de shǒu jī zhuā de tài jǐn.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Let your eyes blink on purpose.",
+      "chinese": "有意识地眨眨眼。",
+      "transliteration": "Yǒu yì shí de zhǎ zhǎ yǎn.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Feel the mug warming your palms.",
+      "chinese": "感受杯子在温暖你的手心。",
+      "transliteration": "Gǎn shòu bēi zi zài wēn nuǎn nǐ de shǒu xīn.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Notice your jaw, release it now.",
+      "chinese": "留意下你的下巴，马上放松。",
+      "transliteration": "Liú yì xià nǐ de xià ba, mǎ shàng fàng sōng.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Relax your belly, even a little.",
+      "chinese": "放松你的肚子，哪怕一点点。",
+      "transliteration": "Fàng sōng nǐ de dù zi, nǎ pà yì diǎn diǎn.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Which exit should I take?",
+      "chinese": "我该从哪个出口出去？",
+      "transliteration": "Wo gai cong na ge chu kou chu qu?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "What street name is this?",
+      "chinese": "这条路叫什么名字？",
+      "transliteration": "Zhe tiao lu jiao shen me ming zi?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Where do I find the ticket office?",
+      "chinese": "售票处在什么地方？",
+      "transliteration": "Shou piao chu zai shen me di fang?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Do I need to take a bridge?",
+      "chinese": "我需要走天桥吗？",
+      "transliteration": "Wo xu yao zou tian qiao ma?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Is there an escalator here?",
+      "chinese": "这里有自动扶梯吗？",
+      "transliteration": "Zhe li you zi dong fu ti ma?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "How long will it take to walk?",
+      "chinese": "走过去大概多久？",
+      "transliteration": "Zou guo qu da gai duo jiu?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Can I avoid stairs, please?",
+      "chinese": "能不能少走楼梯？",
+      "transliteration": "Neng bu neng shao zou lou ti?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Keep going, even when tired.",
+      "chinese": "累了也要继续往前走。",
+      "transliteration": "Lèi le yě yào jìxù wǎng qián zǒu.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Set one goal for today.",
+      "chinese": "今天就定一个小目标。",
+      "transliteration": "Jīntiān jiù dìng yí gè xiǎo mùbiāo.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Commit to the next five minutes.",
+      "chinese": "就专注接下来五分钟。",
+      "transliteration": "Jiù zhuānzhù jiē xiàlái wǔ fēnzhōng.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Break it down, then do the step.",
+      "chinese": "拆开来做下一步就行。",
+      "transliteration": "Chāi kāi lái zuò xià yī bù jiù xíng.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "No quit, just adjust your method.",
+      "chinese": "不放弃，只是换个方法。",
+      "transliteration": "Bù fàngqì, zhǐ shì huàn gè fāngfǎ.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Turn effort into a daily promise.",
+      "chinese": "把努力变成每天的承诺。",
+      "transliteration": "Bǎ nǔlì biàn chéng měitiān de chéngnuò.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Stay with it until it clicks.",
+      "chinese": "坚持到它终于对上了。",
+      "transliteration": "Jiānchí dào tā zhōngyú duì shàng le.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "I can ask without apologizing.",
+      "chinese": "我可以提问，不用道歉。",
+      "transliteration": "Wǒ kěyǐ tíwèn, bú yòng dào qiàn.",
+      "category": "Confidence",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "My tone stays respectful and strong.",
+      "chinese": "我的语气既礼貌又有力量。",
+      "transliteration": "Wǒ de yǔqì jì lǐmào yòu yǒu lìliang.",
+      "category": "Confidence",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "I don’t have to prove anything.",
+      "chinese": "我不需要证明什么。",
+      "transliteration": "Wǒ bù xūyào zhèngmíng shénme.",
+      "category": "Confidence",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "I speak first, then I think.",
+      "chinese": "我先开口，之后再想清楚。",
+      "transliteration": "Wǒ xiān kāikǒu, zhīhòu zài xiǎng qīngchu.",
+      "category": "Confidence",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "I can handle a different outcome.",
+      "chinese": "结果不一样也没关系。",
+      "transliteration": "Jiéguǒ bù yíyàng yě méi guānxi.",
+      "category": "Confidence",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "I choose calm, then I act.",
+      "chinese": "我先选冷静，然后再行动。",
+      "transliteration": "Wǒ xiān xuǎn lěngjìng, ránhòu zài xíngdòng.",
+      "category": "Confidence",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "I’ll slow down and be clear.",
+      "chinese": "我会放慢一点，说得更清楚。",
+      "transliteration": "Wǒ huì fàngmàn yìdiǎn, shuō de gèng qīngchu.",
+      "category": "Confidence",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Text me, I’ll reply in Chinese.",
+      "chinese": "我给你发微信吧，咱们用中文回一句。",
+      "transliteration": "wǒ gěi nǐ fā wēixìn ba, zánmen yòng zhōngwén huí yī jù.",
+      "category": "Motivation",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Set a timer, speak one answer.",
+      "chinese": "定个计时器，你就回答一句。",
+      "transliteration": "dìng gè jìshíqì, nǐ jiù huídá yí jù.",
+      "category": "Motivation",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Motivation grows when you show up.",
+      "chinese": "动力会在你出现的时候长出来。",
+      "transliteration": "dònglì huì zài nǐ chūxiàn de shíhou zhǎng chūlái.",
+      "category": "Motivation",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Say it to the cashier.",
+      "chinese": "去买东西时，跟店员说一句。",
+      "transliteration": "qù mǎi dōngxi shí, gēn diànyuán shuō yī jù.",
+      "category": "Motivation",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Make practice visible on your desk.",
+      "chinese": "把一句话放桌上，天天看见它。",
+      "transliteration": "bǎ yì jù huà fàng zhuōshàng, tiāntiān kànjiàn tā.",
+      "category": "Motivation",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Use phone notes, quick Chinese prompts.",
+      "chinese": "手机备忘录写一句提示，看到就说。",
+      "transliteration": "shǒujī bèiwànglù xiě yì jù tíshì, kàn dào jiù shuō.",
+      "category": "Motivation",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Reward effort, not just results.",
+      "chinese": "别只盯结果，先夸自己今天的努力。",
+      "transliteration": "bié zhǐ dīng jiéguǒ, xiān kuā zìjǐ jīntiān de nǚlì.",
+      "category": "Motivation",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "I sit with what is.",
+      "chinese": "我就坐在此刻的真实里。",
+      "transliteration": "wo jiu zuo zai ci ke de zhen shi li.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Peace grows when I pause.",
+      "chinese": "我停一停，平静就会长出来。",
+      "transliteration": "wo ting yi ting, ping jing jiu hui zhang chu lai.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "My feelings are information, not danger.",
+      "chinese": "我的感受是讯息，不是危险。",
+      "transliteration": "wo de gan shou shi xun xi, bu shi wei xian.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "I choose space inside right now.",
+      "chinese": "我现在给内心留出空间。",
+      "transliteration": "wo xian zai gei nei xin liu chu kong jian.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "I soften my resistance to life.",
+      "chinese": "我放松对生活的抵抗。",
+      "transliteration": "wo fang song dui sheng huo de di kang.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Let my mind be quiet, gently.",
+      "chinese": "让我的心思安静一点点。",
+      "transliteration": "rang wo de xin si an jing yi dian dian.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "I can handle this, slowly.",
+      "chinese": "这件事我能慢慢处理好。",
+      "transliteration": "zhe jian shi wo neng man man chu li hao.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Before meals, we toast with tea",
+      "chinese": "吃饭前，先敬一杯茶",
+      "transliteration": "Chī fàn qián, xiān jìng yì bēi CHÁ.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "At Tomb Sweeping, we bring snacks",
+      "chinese": "清明扫墓时，带点小食供奉",
+      "transliteration": "Qīngmíng sǎo mù shí, dài diǎn xiǎo shí gòng FÈNG.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "We give elders long-stem incense",
+      "chinese": "给长辈上长香，愿您平安",
+      "transliteration": "Gěi zhǎngbèi shàng cháng xiāng, yuàn nín PÍNG AN.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "During spring rains, people pray for harvest",
+      "chinese": "春雨时节，大家祈盼好收成",
+      "transliteration": "Chūn yǔ shí jié, dàjiā QÍ pàn hǎo shōu chéng.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "On Lantern Night, we watch the sunrise",
+      "chinese": "元宵夜里，大家守夜看朝阳",
+      "transliteration": "Yuánxiāo yè lǐ, dàjiā shǒu yè kàn cháo YÁNG.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "We write wishes on temple flags",
+      "chinese": "庙会上，把心愿写在祈福旗上",
+      "transliteration": "Miào huì shàng, bǎ xīn yuàn xiě zài qí fú QÍ shàng.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "On the seventh day, we share story snacks",
+      "chinese": "七夕当天，边聊边吃应景小点心",
+      "transliteration": "Qīxī dāng tiān, biān liáo biān chī yìng jǐng xiǎo diǎn xin.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Where is the airline counter",
+      "chinese": "请问航空公司柜台在哪里",
+      "transliteration": "QING WEN HANG KONG GONG SI GUI TAI ZAI NA LI",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "I want to upgrade my seat",
+      "chinese": "我想把座位升级一下",
+      "transliteration": "WO XIANG BA ZUO WEI SHENG JI YI XIA",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Can I print my ticket here",
+      "chinese": "我可以在这里打印机票吗",
+      "transliteration": "WO KE YI ZAI ZHE LI DA YIN JI PIAO MA",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "How much is the baggage overage",
+      "chinese": "托运行李超重要付多少钱",
+      "transliteration": "TUO YUN LI LI CHAO ZHONG YAO FU DUO SHAO QIAN",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Do you have a luggage scale",
+      "chinese": "你们这里有行李秤吗",
+      "transliteration": "NI MEN ZHE LI YOU HANG LI CHENG MA",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Where can I weigh my bag",
+      "chinese": "我可以在哪里称一下行李重量",
+      "transliteration": "WO KE YI ZAI NA LI CHENG YI XIA HANG LI ZHONG LIANG",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "My belt bag set off the alarm",
+      "chinese": "我的腰包触发了安检警报",
+      "transliteration": "WO DE YAO BA CHU FA LE AN JIAN JING BAO",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-10T16:09:08.563828"
     }
   ],
-  "last_updated": "2026-12-09T13:40:25.562733"
+  "last_updated": "2026-12-10T16:09:08.563828"
 }
