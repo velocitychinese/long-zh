@@ -36119,7 +36119,399 @@
       "transliteration": "WO DE YAO BA CHU FA LE AN JIAN JING BAO",
       "category": "Travel & Airport",
       "generated_at": "2026-12-10T16:09:08.563828"
+    },
+    {
+      "english": "Let s lock the timeline today.",
+      "chinese": "我们今天就把时间表定下来。",
+      "transliteration": "Wo-men jīn tiān jiù bǎ shí jiān biǎo dìng xià lái.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Which day fits you best?",
+      "chinese": "哪一天更适合你？",
+      "transliteration": "Nǎ yī tiān gèng shì hé nǐ?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "I ll draft a simple roadmap.",
+      "chinese": "我来先做一份简单的路线图。",
+      "transliteration": "Wǒ lái xiān zuò yī fèn jiǎn dān de lù xiàn tú.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "What s the first deliverable?",
+      "chinese": "第一个交付成果是什么？",
+      "transliteration": "Dì yī gè jiāo fù chéng guǒ shì shén me?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Let s choose tools and templates.",
+      "chinese": "我们把用什么工具和模板先定下来吧。",
+      "transliteration": "Wo-men bǎ yòng shén me gōng jù hé mó bàn xiān dìng xià lái ba.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Do we need sign off?",
+      "chinese": "我们要不要走审批流程？",
+      "transliteration": "Wo-men yào bú yào zǒu shēn pī liú chéng?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "What risks should we plan for?",
+      "chinese": "有哪些风险需要我们提前考虑？",
+      "transliteration": "Yǒu nǎ xiē fēng xiǎn xū yào wǒ-men tí qián kǎo lǜ?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "I agree with the main idea.",
+      "chinese": "我同意你的主要想法。",
+      "transliteration": "wo TONGYI ni de ZHUYAO xiangfa",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "You make a point, though.",
+      "chinese": "你说得有道理，不过。",
+      "transliteration": "ni shuō de YOU daoli, BUguò",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "That sounds reasonable to me.",
+      "chinese": "这个听起来挺合理的。",
+      "transliteration": "zhege TING qil hé de",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "I’m mostly on your side.",
+      "chinese": "我大体上站在你这边。",
+      "transliteration": "wo dat i shang ZHAN zai ni zhe bian",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "I agree, but with one condition.",
+      "chinese": "我同意，但我有一个条件。",
+      "transliteration": "wo TONGYI, dan wo you yi ge TIAOJIAN",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Let’s consider another approach.",
+      "chinese": "我们换个思路试试吧。",
+      "transliteration": "women HUAN ge si lu SHI shi ba",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "I hear you, but I disagree.",
+      "chinese": "我懂你的意思，不过我不赞同。",
+      "transliteration": "wo dǒng ni de yisi, BUguò wo bu ZANTONG",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Tonight, we go all out",
+      "chinese": "今晚我们好好嗨一场吧。",
+      "transliteration": "JIN WAN WO MEN HAO HAO HAI YI CHANG ba.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Pass me the birthday lighter",
+      "chinese": "把点蜡的打火机递给我吧。",
+      "transliteration": "BA DIAN LA DE DA Huo Ji DI GEI WO ba.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "I brought extra napkins, too",
+      "chinese": "我也带了多的纸巾。",
+      "transliteration": "WO YE DAI LE DUO DE ZHI JIN.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Who wants the first slice?",
+      "chinese": "谁先来吃第一块蛋糕？",
+      "transliteration": "SHUI XIAN LAI CHI DI YI KUAI DAN GAO?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Let me handle the playlist",
+      "chinese": "音乐我来安排，你放心。",
+      "transliteration": "YIN YUE WO LAI AN PAI, ni fang xin.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Are we doing a group toast?",
+      "chinese": "我们一起举杯吗？",
+      "transliteration": "WO MEN YI QI JU BEI ma?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Happy hour starts in five",
+      "chinese": "欢乐时光五分钟后开始。",
+      "transliteration": "HUAN LE SHI GUANG WU FEN ZHONG HOU KAI SHI.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "What’s your set menu price?",
+      "chinese": "你们的套餐多少钱？",
+      "transliteration": "Nǐmen de tào cān duō shao qián?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "I’d like mild flavor, please.",
+      "chinese": "请给我做清淡一点。",
+      "transliteration": "Qǐng gěi wǒ zuò qīng dàn yì diǎn.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Can I see the daily specials?",
+      "chinese": "今天有什么推荐菜吗？",
+      "transliteration": "Jīntiān yǒu shénme tuī jiàn cài ma?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Is there a lunch menu?",
+      "chinese": "你们中午有套餐吗？",
+      "transliteration": "Nǐmen zhōng wǔ yǒu tào cān ma?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Do you have fresh seafood today?",
+      "chinese": "今天有新鲜海鲜吗？",
+      "transliteration": "Jīntiān yǒu xīn xiān hǎi xiān ma?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "What’s the fastest dish you have?",
+      "chinese": "哪道菜上得最快？",
+      "transliteration": "Nǎ dào cài shàng de zuì kuài?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Can we customize the toppings?",
+      "chinese": "配料可以换吗？",
+      "transliteration": "Pèi liào kě yǐ huàn ma?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Begin with a thankful heart",
+      "chinese": "从一颗感恩的心开始",
+      "transliteration": "cong yi ke gan en de xin KAI SHI",
+      "category": "Positive Life",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Choose progress over perfect",
+      "chinese": "把进步放在完美前面",
+      "transliteration": "ba jin bu fang zai wan mei QIAN Mian",
+      "category": "Positive Life",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Let your curiosity lead you",
+      "chinese": "让你的好奇心带路",
+      "transliteration": "rang ni de hao qi xin dai LU",
+      "category": "Positive Life",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Make peace with your timeline",
+      "chinese": "别逼自己按别人的节奏来",
+      "transliteration": "bie bi zi ji an bie ren de jie zou LAI",
+      "category": "Positive Life",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Take one brave step right now",
+      "chinese": "现在就迈出一步勇敢的步伐",
+      "transliteration": "xian zai jiu mai chu yi bu yong gan de bu FA",
+      "category": "Positive Life",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Be the calm in the chaos",
+      "chinese": "在混乱里做那个安静的人",
+      "transliteration": "zai hun luan li zuo na ge an jing de REN",
+      "category": "Positive Life",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Talk less, act with kindness",
+      "chinese": "少说多做，把善意落在行动上",
+      "transliteration": "shao shuo duo zuo, ba shan yi luo zai xing dong SHANG",
+      "category": "Positive Life",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Steal a texture, not a theme",
+      "chinese": "借一个质感，不借主题",
+      "transliteration": "jie YI ge zhi gan, bu jie zhu ti",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Change one detail, keep the goal",
+      "chinese": "只改一个细节，目标不变",
+      "transliteration": "zhi gai YI ge xi jie, mu biao bu bian",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Tell yourself a wrong story",
+      "chinese": "对自己说一个错误的故事",
+      "transliteration": "dui zi ji shuo yi ge cuo wu de gu shi",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Ask why it must be fixed",
+      "chinese": "问问它为什么一定要固定",
+      "transliteration": "wen wen ta wei shen me yi ding yao gu ding",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Turn frustration into a checklist",
+      "chinese": "把挫败变成清单",
+      "transliteration": "ba cuo bai bian cheng qing dan",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Write a caption for an invisible photo",
+      "chinese": "给看不见的照片写标题",
+      "transliteration": "gei kan bu jian de zhao pian xie biao ti",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Speak your idea like a headline",
+      "chinese": "把你的点子说成新闻标题",
+      "transliteration": "ba ni de dian zi shuo cheng xin wen biao ti",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Pick a date vibe, I’m in.",
+      "chinese": "你选约会风格吧，我都可以。",
+      "transliteration": "Ni xuǎn yuēhuì fēnggé ba, wǒ dōu kěyǐ.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "I want to plan our night.",
+      "chinese": "我想给我们把今晚安排好。",
+      "transliteration": "Wǒ xiǎng gěi wǒmen bǎ jīnwǎn ānpái hǎo.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Let’s try a night market.",
+      "chinese": "我们去逛夜市吧。",
+      "transliteration": "Wǒmen qù guàng yèshì ba.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Your opinion matters to me.",
+      "chinese": "我很在意你的想法。",
+      "transliteration": "Wǒ hěn zài yì nǐ de xiǎngfǎ.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Can I steal you for tea?",
+      "chinese": "我可以把你约出来喝杯茶吗？",
+      "transliteration": "Wǒ kěyǐ bǎ nǐ yuē chūlái hē bēi chá ma?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Meet me, no rush, okay?",
+      "chinese": "你来吧，别急，我们慢慢来。",
+      "transliteration": "Nǐ lái ba, bié jí, wǒmen màn man lái.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "I saved you a seat by windows.",
+      "chinese": "我给你留了靠窗的位置。",
+      "transliteration": "Wǒ gěi nǐ liú le kào chuāng de wèizhi.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Let’s reset the living space tonight.",
+      "chinese": "今晚把客厅重新收拾一下吧。",
+      "transliteration": "Jinwan ba keting chongxin shoushi yixia ba.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Breakfast is ready, come get it.",
+      "chinese": "早饭好了，快来吃吧。",
+      "transliteration": "Zaofan hao le, kuai lai chi ba.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Can you wipe the table, please?",
+      "chinese": "你可以把桌子擦干净吗？",
+      "transliteration": "Ni keyi ba zhuozi ca ganjing ma?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "I’ll hang the laundry by the window.",
+      "chinese": "我去把衣服晾在窗边。",
+      "transliteration": "Wo qu ba yifu liang zai chuangbian.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Your slippers are by the door.",
+      "chinese": "拖鞋就在门口那里。",
+      "transliteration": "Tuoxie jiu zai menkou nal i.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Let’s check the smoke alarm together.",
+      "chinese": "我们一起检查一下烟雾报警器吧。",
+      "transliteration": "Women yiqi jiancha yixia yanwu baojingqi ba.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "The bathroom needs a quick refresh.",
+      "chinese": "卫生间该简单整理一下了。",
+      "transliteration": "Weishengjian gai jian dan zhengli yixia le.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T17:10:40.941080"
     }
   ],
-  "last_updated": "2026-12-10T16:09:08.563828"
+  "last_updated": "2026-12-11T17:10:40.941080"
 }
