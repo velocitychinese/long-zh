@@ -36511,7 +36511,399 @@
       "transliteration": "Weishengjian gai jian dan zhengli yixia le.",
       "category": "Family & Home",
       "generated_at": "2026-12-11T17:10:40.941080"
+    },
+    {
+      "english": "Invite them in, no judgment",
+      "chinese": "把门留着，别急着评判",
+      "transliteration": "bǎ mén liúzhe, bié jí zhe píngpàn",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Check in, are you okay?",
+      "chinese": "我问一句，你还好吗",
+      "transliteration": "wǒ wèn yíjù, nǐ hái hǎo ma",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Give a real compliment today",
+      "chinese": "今天夸一句，别只说辛苦",
+      "transliteration": "jīntiān kuā yíjù, bié zhǐ shuō xīnkǔ",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Thank the quiet helpers too",
+      "chinese": "别忘了谢谢那些默默帮忙的人",
+      "transliteration": "bié wàng le xièxie nàxiē mòmò bāngmáng de rén",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Offer a clean reset, please",
+      "chinese": "我们就先这样，重新开始",
+      "transliteration": "wǒmen jiù xiān zhèyàng, chóngxīn kāishǐ",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Use names, make them feel seen",
+      "chinese": "叫对名字，你会更被看见",
+      "transliteration": "jiào duì míngzì, nǐ huì gèng bèi kànjiàn",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Slow reply, I’m listening",
+      "chinese": "我慢一点回，你先说完",
+      "transliteration": "wǒ màn yìdiǎn huí, nǐ xiān shuōwán",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Momentum feels unstoppable right now",
+      "chinese": "现在我有种停不下来的势头",
+      "transliteration": "Xiànzài wǒ yǒu zhǒng tíng bù xiàlái de shì tóu",
+      "category": "Success",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Small doubts, big next step",
+      "chinese": "小小的怀疑也挡不住下一步",
+      "transliteration": "Xiǎoxiǎo de huáiyí yě dǎng bù zhù xià yíbù",
+      "category": "Success",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Today I win by focusing",
+      "chinese": "今天我靠专注赢下来",
+      "transliteration": "Jīntiān wǒ kào zhuānzhù yíng xiàlái",
+      "category": "Success",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "I choose action over overthinking",
+      "chinese": "我不想太多, 直接去做",
+      "transliteration": "Wǒ bù xiǎng tài duō, zhíjiē qù zuò",
+      "category": "Success",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "One call can change everything",
+      "chinese": "我先打个电话, 机会就来了",
+      "transliteration": "Wǒ xiān dǎ gè diànhuà, jīhuì jiù lái le",
+      "category": "Success",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "I’m building confidence in public",
+      "chinese": "我当着大家也敢尝试",
+      "transliteration": "Wǒ dāngzhe dàjiā yě dǎn chángshì",
+      "category": "Success",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Consistency, even on tired days",
+      "chinese": "我累也照样保持节奏",
+      "transliteration": "Wǒ lèi yě zhàoyàng bǎochí jiézòu",
+      "category": "Success",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "I laugh, then keep going.",
+      "chinese": "我笑一下，然后继续前进。",
+      "transliteration": "Wo xiao yixia, ranhou jixu qianjin.",
+      "category": "Joy",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "My shoulders loosen, finally.",
+      "chinese": "我的肩膀终于放松了。",
+      "transliteration": "Wo de jianbang zhongyu fangsong le.",
+      "category": "Joy",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "I savor this quiet moment.",
+      "chinese": "我慢慢品味这安静的时刻。",
+      "transliteration": "Wo manman pinwei zhe anjing de shike.",
+      "category": "Joy",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Good news finds me today.",
+      "chinese": "好消息今天找上我了。",
+      "transliteration": "Hao xiaoxi jintian zhaoshang wo le.",
+      "category": "Joy",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "I choose kindness, it pays.",
+      "chinese": "我选择善意，回报就来了。",
+      "transliteration": "Wo xuanze shanyi, huibao jiu laile.",
+      "category": "Joy",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "I drink water, feel refreshed.",
+      "chinese": "我喝点水，整个人清爽起来。",
+      "transliteration": "Wo he dian shui, zhengge ren qingshuang qilai.",
+      "category": "Joy",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "I greet the day with a smile.",
+      "chinese": "我带着微笑迎接今天。",
+      "transliteration": "Wo daizhe weixiao yingjie jintian.",
+      "category": "Joy",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Define the finish line, now.",
+      "chinese": "把终点说清楚, 现在就做.",
+      "transliteration": "Bǎ zhōngdiǎn shuō qīngchu, XIÀNZÀI jiù zuò.",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "I choose the result, not noise.",
+      "chinese": "我选择结果, 不被噪音带走.",
+      "transliteration": "Wǒ xuǎnzé jiéguǒ, bù bèi zàoyīn dàizǒu.",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Make it real with one action.",
+      "chinese": "用一个行动把它变真实.",
+      "transliteration": "Yòng yí gè xíngdòng bǎ tā biàn zhēnshí.",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "What’s my metric for today?",
+      "chinese": "今天我的衡量标准是什么?",
+      "transliteration": "Jīntiān wǒ de héngliáng biāozhǔn shì shénme?",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Plan for obstacles, then proceed.",
+      "chinese": "先想会遇到什么, 再继续走.",
+      "transliteration": "Xiān xiǎng huì yùdào shénme, zài jìxù zǒu.",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Keep my goal visible, daily.",
+      "chinese": "把目标放在眼前, 每天都看见.",
+      "transliteration": "Bǎ mùbiāo fàng zài yǎnqián, měitiān dōu kànjiàn.",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "I’ll do the boring part first.",
+      "chinese": "我先把最无聊的事做了.",
+      "transliteration": "Wǒ xiān bǎ zuì wúliáo de shì zuò le.",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "What exchange rate will I get?",
+      "chinese": "你们等下换汇按什么汇率来算？",
+      "transliteration": "Nǐmen děngxià huànhuì àn shénme huìlǜ lái suàn",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Is my transfer really secure?",
+      "chinese": "你们的转账安全吗？",
+      "transliteration": "Nǐmen de zhuǎnzǎng ānquán ma",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Can I deposit checks here?",
+      "chinese": "我能在这儿存支票吗？",
+      "transliteration": "Wǒ néng zài zhèr cún zhīpiào ma",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Where do I find my routing number?",
+      "chinese": "汇款用的路由号码在哪里看？",
+      "transliteration": "Huìkuǎn yòng de lùyóu hàomǎ zài nǎlǐ kàn",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Do you support contactless payments?",
+      "chinese": "你们可以刷手机或非接触支付吗？",
+      "transliteration": "Nǐmen kěyǐ shuā shǒujī huò fēijiēchù zhīfù ma",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Can I set a card spending lock?",
+      "chinese": "我想临时把卡片暂停使用可以吗？",
+      "transliteration": "Wǒ xiǎng línshí bǎ kǎpiàn zàntíng shǐyòng kěyǐ ma",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Why was my payment declined?",
+      "chinese": "我这笔刷卡怎么被拒了？",
+      "transliteration": "Wǒ zhè bǐ shuākǎ zěnme bèi jù le",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "I’m allowed to feel hopeful.",
+      "chinese": "我允许自己保持希望。",
+      "transliteration": "Wǒ yun XU zìjǐ bǎochí Xi WANG.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Let hope wait for me.",
+      "chinese": "让希望先等我一下。",
+      "transliteration": "Ràng Xi WANG xiān děng wǒ yí xià.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Hope helps me soften, not quit.",
+      "chinese": "希望让我变柔和，但不放弃。",
+      "transliteration": "Xi WANG ràng wǒ biàn RÓU he, dàn bù fàng qì.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "I’ll text hope, one step.",
+      "chinese": "我发条信息给希望，一步一步来。",
+      "transliteration": "Wǒ fā tiáo xìn xī gěi Xi WANG, yì bù yì bù lái.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Hope says, keep your voice.",
+      "chinese": "希望提醒我把声音留在前面。",
+      "transliteration": "Xi WANG tí xǐng wǒ bǎ shēng yīn liú zài qián miàn.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "I’m not stuck, I’m hoping.",
+      "chinese": "我不是被困住了，我是在等希望。",
+      "transliteration": "Wǒ bú shì bèi kùn zhù le, wǒ shì zài děng Xi WANG.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Hope feels like a small door.",
+      "chinese": "希望像一扇小门，向我打开。",
+      "transliteration": "Xi WANG xiàng yì shàn xiǎo mén, xiàng wǒ dǎ kāi.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Can I get a room with a view?",
+      "chinese": "我想住有景观的房间，可以吗？",
+      "transliteration": "Wo xiang zhu you jingguan de fangjian, ke yi ma?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Is there a minibar in my room?",
+      "chinese": "我房间里有迷你吧吗？",
+      "transliteration": "Wo fangjian li you mi ni ba ma?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "How do I use the safe?",
+      "chinese": "保险箱怎么用？",
+      "transliteration": "Bao xian xiang zen me yong?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Do you provide bottled water?",
+      "chinese": "你们提供瓶装水吗？",
+      "transliteration": "Ni men ti gong ping zhuang shui ma?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Can I get a non-allergy option?",
+      "chinese": "可以给我无过敏的床品吗？",
+      "transliteration": "Ke yi gei wo wu guo min de chuangpin ma?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Do you have family rooms available?",
+      "chinese": "你们有家庭房吗？",
+      "transliteration": "Ni men you jia ting fang ma?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "Is there an extra charge for breakfast?",
+      "chinese": "早餐需要额外收费吗？",
+      "transliteration": "Zao can xu yao yu ai shou fei ma?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "I can say no, calmly",
+      "chinese": "我可以平静地拒绝，",
+      "transliteration": "Wǒ kěyǐ píngjìng de jùjué,",
+      "category": "Strength",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "I keep my promises to me",
+      "chinese": "我对自己说到做到，",
+      "transliteration": "Wǒ duì zìjǐ shuōdào zuòdào,",
+      "category": "Strength",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "My pace is still progress",
+      "chinese": "我的节奏慢也算进步，",
+      "transliteration": "Wǒ de jiézòu màn yě suàn jìnbù,",
+      "category": "Strength",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "I protect my sleep like medicine",
+      "chinese": "我把睡眠当作良药来保护，",
+      "transliteration": "Wǒ bǎ shuìmián dāngzuò liángyào lái bǎohù,",
+      "category": "Strength",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "I can handle the awkward pause",
+      "chinese": "我能承受那尴尬的空白，",
+      "transliteration": "Wǒ néng chéngshòu nà gāngà de kōngbái,",
+      "category": "Strength",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "I choose actions over arguments",
+      "chinese": "我把行动放在争论之前，",
+      "transliteration": "Wǒ bǎ xíngdòng fàng zài zhēnglùn zhīqián,",
+      "category": "Strength",
+      "generated_at": "2026-12-12T16:07:01.298059"
+    },
+    {
+      "english": "I ask for details, not blame",
+      "chinese": "我先问清楚细节，再找解决方法，",
+      "transliteration": "Wǒ xiān wèn qīngchǔ xìjié, zài zhǎo jiějué fāngfǎ,",
+      "category": "Strength",
+      "generated_at": "2026-12-12T16:07:01.298059"
     }
   ],
-  "last_updated": "2026-12-11T17:10:40.941080"
+  "last_updated": "2026-12-12T16:07:01.298059"
 }
