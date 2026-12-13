@@ -1039,7 +1039,39 @@
     {
       "category": "Strength",
       "date": "2026-12-12"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "Friendship",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "Inspiration",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "Work & Office",
+      "date": "2026-12-13"
     }
   ],
-  "last_updated": "2026-12-12T16:07:01.328424"
+  "last_updated": "2026-12-13T15:03:16.193367"
 }
