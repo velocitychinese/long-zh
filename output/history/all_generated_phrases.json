@@ -39255,7 +39255,399 @@
       "transliteration": "wǒ bǎohù de shì jīnglì, bú zhǐ shì shíjiān",
       "category": "Purpose",
       "generated_at": "2026-12-18T07:13:58.746063"
+    },
+    {
+      "english": "I choose calm, even if it's messy.",
+      "chinese": "我选择平静，就算事情有点乱。",
+      "transliteration": "Wǒ xuǎnzé Píngjìng, jiùsuàn shìqíng yǒudiǎn luàn.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "I do the next right thing.",
+      "chinese": "我就做下一件正确的事。",
+      "transliteration": "Wǒ jiù zuò xià yí jiàn zhèngquè de shì.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "I keep my focus on results.",
+      "chinese": "我把注意力放在结果上。",
+      "transliteration": "Wǒ bǎ zhùyìlì fàng zài jiéguǒ shàng.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "I rest strategically, not just escape.",
+      "chinese": "我有策略地休息，不是逃避。",
+      "transliteration": "Wǒ yǒu cèlüè de xiūxi, bú shì táobì.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "I speak up, then let it go.",
+      "chinese": "我把话说出来，然后就放下。",
+      "transliteration": "Wǒ bǎ huà shuō chūlái, ránhòu jiù fàngxià.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "I ask myself, what helps me now?",
+      "chinese": "我问自己，现在什么最能帮到我？",
+      "transliteration": "Wǒ wèn zìjǐ, xiànzài shénme zuì néng bāng dào wǒ?",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "I don't chase perfection. I finish.",
+      "chinese": "我不追求完美，我只把它做完。",
+      "transliteration": "Wǒ bú zhuīqiú wánměi, wǒ zhǐ bǎ tā zuò wán.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "How much is the deposit?",
+      "chinese": "押金要多少呢？",
+      "transliteration": "ya jin YAO duo shao ne",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Can I pay by credit card?",
+      "chinese": "我可以刷信用卡吗？",
+      "transliteration": "wo keyi shua xin yong ka ma",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Do you have any refundable rates?",
+      "chinese": "你们有可退的房价吗？",
+      "transliteration": "ni men you ke tui de fang jia ma",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Is there free Wi-Fi in the room?",
+      "chinese": "房间里有免费Wi-Fi吗？",
+      "transliteration": "fang jian li you mian fei Wi-Fi ma",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Can I get a late check-in?",
+      "chinese": "我可以晚一点入住吗？",
+      "transliteration": "wo ke yi wan yi dian ru zhu ma",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "I need an invoice for my stay.",
+      "chinese": "我需要开住宿发票。",
+      "transliteration": "wo xu yao kai zhu su fa piao",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Where do I request extra towels?",
+      "chinese": "我去哪里要额外毛巾？",
+      "transliteration": "wo qu na li yao e wai mao jin",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Can we set up a quick standup?",
+      "chinese": "我们能不能安排一个短站会, 现在就开始？",
+      "transliteration": "Wǒmen néng bù néng ānpái yí gè duǎn zhàn huì, xiànzài jiù kāishǐ?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "I need your input on this doc.",
+      "chinese": "我想听听你对这份文档的想法。",
+      "transliteration": "Wǒ xiǎng tīngting nǐ duì zhè fèn wéndàng de xiǎngfǎ.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Where is the latest version saved?",
+      "chinese": "最新版本保存在哪儿, 我找不到。",
+      "transliteration": "Zuìxīn bǎnběn bǎocún zài nǎr, wǒ zhǎobudào.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Do we have budget for this?",
+      "chinese": "这个事情的预算够吗？",
+      "transliteration": "Zhège shìqing de yùsuàn gòu ma?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Please loop in finance on this.",
+      "chinese": "麻烦把财务也拉进来一起看。",
+      "transliteration": "Máfan bǎ cáiwù yě lā jìn lái yìqǐ kàn.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "I’m waiting on your review.",
+      "chinese": "我在等你审阅, 可以给我个进度吗？",
+      "transliteration": "Wǒ zài děng nǐ shěnyuè, kěyǐ gěi wǒ gè jìndù ma?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Who should we contact for IT help?",
+      "chinese": "IT这边找谁, 你知道吗？",
+      "transliteration": "IT zhè biān zhǎo shéi, nǐ zhīdào ma?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "No, for real, not joking.",
+      "chinese": "不，我是认真的，不是开玩笑。",
+      "transliteration": "Bu, wo SHI renzhen de, bu shi kaixiao.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "That s not it, honestly.",
+      "chinese": "不太对味，老实说。",
+      "transliteration": "Bu tai duìwèi, laoshi shuo.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "You re doing the most, huh?",
+      "chinese": "你也太用力了吧。",
+      "transliteration": "Ni ye tai yongli le ba.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Stop stalling, just say it.",
+      "chinese": "别拖了，直接说。",
+      "transliteration": "Bie tuō le, zhi jie shuo.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "I m gonna pass on that.",
+      "chinese": "我就不去了，算了吧。",
+      "transliteration": "Wo jiu bu qu le, suan le ba.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Okay, you win this time.",
+      "chinese": "行吧，你赢了。",
+      "transliteration": "Xing ba, ni ying le.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Careful, that s slippery.",
+      "chinese": "小心点，挺滑的。",
+      "transliteration": "Xiao xin diǎn, ting huá de.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "I need to ask about dosing instructions",
+      "chinese": "我想问一下用药说明怎么说",
+      "transliteration": "Wǒ xiǎng wèn yíxià yòngyào shuōmíng zěnme shuō",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "How should I take it with food",
+      "chinese": "这个饭前饭后怎么吃",
+      "transliteration": "Zhège fàn qián fàn hòu zěnme chī",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Can I get tablets instead of capsules",
+      "chinese": "能不能换成片剂，不要胶囊",
+      "transliteration": "Néng bù néng huàn chéng piàn jì, bù yào jiāo náng",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "What’s the correct measuring tool",
+      "chinese": "这药要用量勺吗，怎么量",
+      "transliteration": "Zhè yào yào yòng liáng shá ma, zěnme liáng",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Should I avoid driving after taking it",
+      "chinese": "吃完以后能不能开车",
+      "transliteration": "Chī wán yǐhòu néng bù néng kāi chē",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Where do I pay for the medicine",
+      "chinese": "我在哪儿付药费",
+      "transliteration": "Wǒ zài nǎr fù yào fèi",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Can you explain how to store it",
+      "chinese": "这个药放哪里比较合适",
+      "transliteration": "Zhège yào fàng nǎlǐ bǐjiào héshì",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "You text me, I smile right away",
+      "chinese": "你一发消息, 我就立刻笑了",
+      "transliteration": "ni yi fa xiaoxi, WO jiu liji xiao le",
+      "category": "Friendship",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Your friendship feels like home",
+      "chinese": "你的友谊让我觉得像回家",
+      "transliteration": "ni de youyi rang wo juede xiang hui jia",
+      "category": "Friendship",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "We cheer each other’s courage",
+      "chinese": "我们彼此为勇气加油",
+      "transliteration": "women bi ci wei yongqi jia you",
+      "category": "Friendship",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Thanks for being my safe place",
+      "chinese": "谢谢你给我一个安全的地方",
+      "transliteration": "xie xie ni gei wo yi ge anquan de difang",
+      "category": "Friendship",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "When you call, it means a lot",
+      "chinese": "你一打电话, 我特别在意",
+      "transliteration": "ni yi da dianhua, WO te bie zai yi",
+      "category": "Friendship",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "I won’t ghost you, ever",
+      "chinese": "我不会不回你消息, 永远不会",
+      "transliteration": "wo bu hui bu hui ni xiaoxi, yongyuan bu hui",
+      "category": "Friendship",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "We keep it real, together",
+      "chinese": "我们一起把话说清楚",
+      "transliteration": "women yi qi ba hua shuo qingchu",
+      "category": "Friendship",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Keep a running idea list",
+      "chinese": "保持一个随写灵感清单",
+      "transliteration": "bǎochí yí gè suíxiě línggǎn qīngdān",
+      "category": "Inspiration",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Switch to daydream mode, briefly",
+      "chinese": "短暂切换到白日做梦模式",
+      "transliteration": "duǎnzàn qiēhuàn dào bái rì zuò mèng móshì",
+      "category": "Inspiration",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Call it, even if imperfect",
+      "chinese": "先定个名字, 哪怕还不完美",
+      "transliteration": "xiān dìng gè míngzì, nǎpà hái bù wánměi",
+      "category": "Inspiration",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Steal ideas from today’s errands",
+      "chinese": "从今天的跑腿里偷一点灵感",
+      "transliteration": "cóng jīntiān de pǎotuǐ lǐ tōu yìdiǎn línggǎn",
+      "category": "Inspiration",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Ask what if I try now",
+      "chinese": "问问自己, 如果现在就试呢",
+      "transliteration": "wèn wèn zìjǐ, rúguǒ xiànzài jiù shì ne",
+      "category": "Inspiration",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Change one detail, watch it click",
+      "chinese": "改动一个细节, 看它怎么就通了",
+      "transliteration": "gǎidòng yí gè xìjié, kàn tā zěnme jiù tōng le",
+      "category": "Inspiration",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Read aloud to unstick my thoughts",
+      "chinese": "把想法读出声来, 它就会松动",
+      "transliteration": "bǎ xiǎngfǎ dú chū shēnglái, tā jiù huì sōngdòng",
+      "category": "Inspiration",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Any coupons available right now?",
+      "chinese": "现在有优惠券吗？",
+      "transliteration": "Xiànzài yǒu yōuhuìjuàn ma?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Can I use my membership here?",
+      "chinese": "我能在这儿用会员优惠吗？",
+      "transliteration": "Wǒ néng zài zhèr yòng huìyuán yōuhuì ma?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Do you have an online price?",
+      "chinese": "网上的价格会更便宜吗？",
+      "transliteration": "Wǎngshàng de jiàgé huì gèng piányi ma?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Is this price per item?",
+      "chinese": "这个价格是一件一件算的吗？",
+      "transliteration": "Zhège jiàgé shì yī jiàn yī jiàn suàn de ma?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "What’s the cheapest payment option?",
+      "chinese": "分期有什么优惠吗？",
+      "transliteration": "Fēnqī yǒu shénme yōuhuì ma?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Can I see the price history?",
+      "chinese": "这个商品以前降价过吗？",
+      "transliteration": "Zhège shāngpǐn yǐqián jiàngjià guò ma?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "Does this include a receipt?",
+      "chinese": "我可以开正式发票吗？",
+      "transliteration": "Wǒ kěyǐ kāi zhèngshì fāpiào ma?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T22:51:58.460158"
     }
   ],
-  "last_updated": "2026-12-18T07:13:58.746063"
+  "last_updated": "2026-12-18T22:51:58.460158"
 }
