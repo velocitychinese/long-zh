@@ -39647,7 +39647,399 @@
       "transliteration": "Wǒ kěyǐ kāi zhèngshì fāpiào ma?",
       "category": "Shopping & Prices",
       "generated_at": "2026-12-18T22:51:58.460158"
+    },
+    {
+      "english": "I start with steady breathing",
+      "chinese": "我先用稳定的呼吸热身。",
+      "transliteration": "wo xian yong wen ding de hu xi re shen.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Short walk, big mood shift",
+      "chinese": "走几分钟，心情就不一样了。",
+      "transliteration": "zou ji fen zhong, xin qing jiu bu yi yang le.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "I brace my abs before lift",
+      "chinese": "抬之前，我先收紧腹部。",
+      "transliteration": "tai zhi qian, wo xian shou jin fu bu.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Keep water close, sip often",
+      "chinese": "水带在旁边，记得慢慢喝。",
+      "transliteration": "shui dai zai pang bian, ji de man man he.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "I choose form, then add weight",
+      "chinese": "动作对了再加重量，不着急。",
+      "transliteration": "zuo yu dui le zai jia zhong liang, bu zhe ji.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Today I train my legs smart",
+      "chinese": "今天我练腿，讲究节奏。",
+      "transliteration": "jin tian wo lian tui, jiang jiu jie zou.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Feel the stretch, not the strain",
+      "chinese": "伸展到位就停，别硬撑。",
+      "transliteration": "shen zhan dao wei jiu ting, bie ying cheng.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Thanks for the quick encouragement.",
+      "chinese": "谢谢你给我的及时鼓励。",
+      "transliteration": "XièXIE nǐ gěi wǒ de jíSHÍ gǔLÌ.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "I appreciate your thoughtful words.",
+      "chinese": "我很感激你说的那些贴心话。",
+      "transliteration": "Wǒ hěn gǎnJǐ nǐ shuō de nàXIē tiēXīn huà.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Thanks for making it easier.",
+      "chinese": "谢谢你把事情变得更容易。",
+      "transliteration": "XièXIE nǐ bǎ shìQing biàn de gèng róngYì.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "I’m thankful for your steady help.",
+      "chinese": "谢谢你一直以来的支持。",
+      "transliteration": "XièXIE nǐ yìZhí lái de zhīCHÍ.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Thank you for checking in kindly.",
+      "chinese": "谢谢你用心来问候我。",
+      "transliteration": "XièXIE nǐ yòngXīn lái wènHòu wǒ.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Your support kept me moving.",
+      "chinese": "你一直支持我，所以我才走得下去。",
+      "transliteration": "Nǐ yìZhí zhīCHÍ wǒ, suǒYǐ wǒ cái zǒu de xiàqù.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "I owe you a favor.",
+      "chinese": "我欠你一个人情。",
+      "transliteration": "Wǒ qiàn nǐ yí gè rénQing.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Celebrate small wins, then continue",
+      "chinese": "先庆祝小小的胜利，再往前走。",
+      "transliteration": "xiān QÌNGZHÙ xiǎoxiǎo de shènglì, zài wǎngqián zǒu.",
+      "category": "Growth",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Let your schedule protect your growth",
+      "chinese": "把成长写进日程表，让它有位置。",
+      "transliteration": "bǎ chéngzhǎng xiě jìn rìchéngbiǎo, ràng tā yǒu wèizhi.",
+      "category": "Growth",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Turn feedback into kind coaching",
+      "chinese": "别把批评当敌人，换成温柔的教练。",
+      "transliteration": "bié bǎ pīpíng dāng dírén, huàn chéng wēnróu de jiàoliàn.",
+      "category": "Growth",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Choose one habit to strengthen",
+      "chinese": "挑一个习惯坚持下去，让它更稳。",
+      "transliteration": "tiāo yí gè xíguàn jiānchí xiàqù, ràng tā gèng wěn.",
+      "category": "Growth",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Ask, what did I learn today?",
+      "chinese": "今天我学到了什么，先问自己一句。",
+      "transliteration": "jīntiān wǒ xué dào le shénme, xiān wèn zìjǐ yí jù.",
+      "category": "Growth",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Speak with fewer excuses, more action",
+      "chinese": "少找借口，多做一步就够了。",
+      "transliteration": "shǎo zhǎo jièkǒu, duō zuò yí bù jiù gòu le.",
+      "category": "Growth",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Meet fear, then breathe and move",
+      "chinese": "怕的时候就停一停，深呼吸，再往前走。",
+      "transliteration": "pà de shíhòu jiù tíng yì tíng, shēnhūxī, zài wǎngqián zǒu.",
+      "category": "Growth",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "The clouds moved fast, huh.",
+      "chinese": "云跑得挺快的啊。",
+      "transliteration": "Yun PAO de TING kuai de a.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "It feels humid today, wow.",
+      "chinese": "今天挺潮的，真是。",
+      "transliteration": "JinTIAN TING CHAO de, ZHEN shì.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Does it smell like wet earth?",
+      "chinese": "空气有土味吗，挺特别的。",
+      "transliteration": "KongQIU you TU wei ma, TING teBIe de.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "I hear geese, must be pleasant.",
+      "chinese": "我听见鸟叫了，应该不错。",
+      "transliteration": "Wo TINGJIAN NIAO JIAO le, yingGai bucuo.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Is the wind coming from the sea?",
+      "chinese": "风是不是从海那边吹来的？",
+      "transliteration": "FENG shi BU SHI cong HAI na BIAN chui LAI de?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "It s muggy, like it won t cool.",
+      "chinese": "闷得慌，好像也降不下来。",
+      "transliteration": "MEN de huang, haoXIANG ye jiang bu xia lai.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "The air feels a bit sharp.",
+      "chinese": "空气有点干冷，挺清醒的。",
+      "transliteration": "KongQIU you dian gan LENG, TING qingXing de.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "I’m ready to reset, softly.",
+      "chinese": "我准备先温柔地重新开始。",
+      "transliteration": "Wo zhunbei xian WENROU de chongxin kaishi.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "I forgive you, then I step back.",
+      "chinese": "我宽恕你，然后我先退一步。",
+      "transliteration": "Wo kuanshu ni, ranhou wo xian tui yibu.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Let’s talk like adults again.",
+      "chinese": "我们再像成年人一样好好聊聊。",
+      "transliteration": "Women zai xiang chengnian ren yiyang haohao liaoliao.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "I hear you, and I choose calm.",
+      "chinese": "我听见了你的感受，我选择平静。",
+      "transliteration": "Wo tingjian le ni de ganshou, wo xuanze pingjing.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "I’ll forgive, but I won’t pretend.",
+      "chinese": "我会宽恕，但我不装作没发生。",
+      "transliteration": "Wo hui kuanshu, dan wo bu zhuangzuo mei fasheng.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "I’m not keeping score anymore.",
+      "chinese": "我不再计较了。",
+      "transliteration": "Wo bu zai jijiao le.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "I forgive, and I focus on now.",
+      "chinese": "我宽恕你，把注意力放在当下。",
+      "transliteration": "Wo kuanshu ni, ba zhuyili fang zai dangxia.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "I just texted you a link.",
+      "chinese": "我刚刚给你发了个链接。",
+      "transliteration": "Wo ganggang gei ni fa le ge lianjie.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Call me when you finish up.",
+      "chinese": "等你忙完再给我打电话。",
+      "transliteration": "Deng ni mangwan zai gei wo da dianhua.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Send it to me by text.",
+      "chinese": "你用短信发给我就行。",
+      "transliteration": "Ni yong duanxin fa gei wo jiu xing.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Can you reply with yes or no?",
+      "chinese": "你就回我一个是还是否，好吗？",
+      "transliteration": "Ni jiu hui wo yi ge shi haishi fou, haoma?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "I need the address, please text.",
+      "chinese": "我需要地址，你发个短信给我吧。",
+      "transliteration": "Wo xuyao dizhi, ni fa ge duanxin gei wo ba.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Your message arrived at the right time.",
+      "chinese": "你这条消息来得正好。",
+      "transliteration": "Ni zhe tiao xiaoxi laide zhenghao.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "I’m available, go ahead and call.",
+      "chinese": "我这会儿有空，你直接打过来吧。",
+      "transliteration": "Wo zhe hui er you kong, ni zhijie da guolai ba.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Slow eyes, fast mind, steady heart",
+      "chinese": "眼慢一点，心稳一点，想得更快",
+      "transliteration": "yǎn MÀN yìdiǎn, xīn wěn yìdiǎn, xiǎng de gèng KUÀI",
+      "category": "Wisdom",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Treat problems like puzzles, not storms",
+      "chinese": "把问题当作拼图，而不是灾难",
+      "transliteration": "bǎ wèn tí dāng zuò pīn tú, ér bù shì zāi nàn",
+      "category": "Wisdom",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Before speaking, check your intent",
+      "chinese": "开口前先确认你的动机",
+      "transliteration": "kāi kǒu qián xiān quèrèn nǐ de dòng jī",
+      "category": "Wisdom",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "You can be curious and careful",
+      "chinese": "好奇可以很谨慎",
+      "transliteration": "hào qí kě yǐ hěn jǐn shèn",
+      "category": "Wisdom",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "One clear boundary, less mental noise",
+      "chinese": "立个清晰边界，脑子更安静",
+      "transliteration": "lì gè qīng xī biān jiè, nǎo zi gèng ān jìng",
+      "category": "Wisdom",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Ask for facts, not just opinions",
+      "chinese": "先要事实，再讨论观点",
+      "transliteration": "xiān yào shì shí, zài tǎo lùn guān diǎn",
+      "category": "Wisdom",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "Notice what you avoid, then face it",
+      "chinese": "看看你在躲什么，再慢慢面对",
+      "transliteration": "kàn kàn nǐ zài duǒ shén me, zài màn màn miàn duì",
+      "category": "Wisdom",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "I notice beauty, then I smile.",
+      "chinese": "我看见美, 然后笑一笑。",
+      "transliteration": "Wǒ kànjiàn měi, ránhòu xiào yí xiào.",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "I choose gentle pace, not panic.",
+      "chinese": "我选温柔的节奏, 不选慌张。",
+      "transliteration": "Wǒ xuǎn wēnróu de jiézòu, bù xuǎn huāngzhāng.",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "I let praise sink in today.",
+      "chinese": "我让表扬今天慢慢落下。",
+      "transliteration": "Wǒ ràng biǎoyáng jīntiān mànman luòxià.",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "I take a real lunch break.",
+      "chinese": "我好好吃午饭, 真的休息。",
+      "transliteration": "Wǒ hǎohāo chī wǔfàn, zhēn de xiūxi.",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "I hug myself, briefly, warmly.",
+      "chinese": "我抱抱自己, 一下就好, 很暖。",
+      "transliteration": "Wǒ bào bào zìjǐ, yíxià jiù hǎo, hěn nuǎn.",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "I speak thanks to my body.",
+      "chinese": "我对身体说谢谢, 真诚一点。",
+      "transliteration": "Wǒ duì shēntǐ shuō xièxie, zhēnchéng yìdiǎn.",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T06:59:46.932603"
+    },
+    {
+      "english": "I clear one small surface, slowly.",
+      "chinese": "我慢慢清理一小块桌面, 心就亮了。",
+      "transliteration": "Wǒ mànman qīnglǐ yí xiǎo kuài zhuōmiàn, xīn jiù liàng le.",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T06:59:46.932603"
     }
   ],
-  "last_updated": "2026-12-18T22:51:58.460158"
+  "last_updated": "2026-12-19T06:59:46.932603"
 }
