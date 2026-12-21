@@ -40431,7 +40431,399 @@
       "transliteration": "Xiàn zài rén duō ma?",
       "category": "Public Transportation",
       "generated_at": "2026-12-20T07:07:23.355348"
+    },
+    {
+      "english": "What do you like doing outside?",
+      "chinese": "你平时喜欢做什么？",
+      "transliteration": "NI PING SHI XI HUAN ZUO SHENME?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "Do you live nearby, by chance?",
+      "chinese": "你住在附近吗？",
+      "transliteration": "NI ZHU ZAI FU JIN MA?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "I’m excited to meet you today.",
+      "chinese": "能见到你我很高兴，今天真的很开心。",
+      "transliteration": "NENG JIAN DAO NI WO HEN GAO XING, JIN TIAN ZHEN DE HEN KAI XIN.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "How should I address you?",
+      "chinese": "我该怎么称呼你呢？",
+      "transliteration": "WO GAI ZENME CHENG HU NI NE?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "May I shake your hand?",
+      "chinese": "我可以和你握手吗？",
+      "transliteration": "WO KE YI HE NI WO SHOU MA?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "Where do you usually eat out?",
+      "chinese": "你一般去哪儿吃饭？",
+      "transliteration": "NI YI BAN QU NA ER CHI FAN?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "Do you enjoy spicy food?",
+      "chinese": "你喜欢吃辣的吗？",
+      "transliteration": "NI XI HUAN CHI LA DE MA?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "I feel safe with you",
+      "chinese": "有你在我会觉得很安心",
+      "transliteration": "Yǒu nǐ zài wǒ huì juéde hěn ānxīn",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "I m feeling restless tonight",
+      "chinese": "我今晚有点坐立不安",
+      "transliteration": "Wǒ jīn wǎn yǒudiǎn zuò lì bù ān",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "That silence makes me uneasy",
+      "chinese": "那种沉默让我有点不安",
+      "transliteration": "Nà zhǒng chénmò ràng wǒ yǒudiǎn bù ān",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "I m ashamed of my mistake",
+      "chinese": "我为自己的错误感到羞愧",
+      "transliteration": "Wǒ wèi zìjǐ de cuòwù gǎndào xiūkuì",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "I feel relieved it s over",
+      "chinese": "终于结束了，我松了一口气",
+      "transliteration": "Zhōngyú jiéshù le, wǒ sōng le yì kǒu qì",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "My joy comes in waves",
+      "chinese": "我的快乐一阵阵涌上来",
+      "transliteration": "Wǒ de kuàilè yí zhèn zhèn yǒng shànglái",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "I m uneasy about the change",
+      "chinese": "我对这次变动有点担心",
+      "transliteration": "Wǒ duì zhè cì biàndòng yǒudiǎn dānxīn",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "I belong in this conversation",
+      "chinese": "我也配参与这场对话。",
+      "transliteration": "Wǒ yě pèi cān yù zhè chǎng duìhuà.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "I can start with one sentence",
+      "chinese": "我先说一句就够了。",
+      "transliteration": "Wǒ xiān shuō yí jù jiù gòu le.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "My pace is already confident",
+      "chinese": "我的节奏本身就很自信。",
+      "transliteration": "Wǒ de jiézòu běnshēn jiù hěn zìxìn.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "I speak, then listen closely",
+      "chinese": "我先说，再认真听。",
+      "transliteration": "Wǒ xiān shuō, zài rènzhēn tīng.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "I can correct myself without fear",
+      "chinese": "我可以改口，不必害怕。",
+      "transliteration": "Wǒ kěyǐ gǎikǒu, bùbì hàipà.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "I don t need to sound perfect",
+      "chinese": "我不必追求完美的表达。",
+      "transliteration": "Wǒ bùbì zhuīqiú wánměi de biǎodá.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "I trust my preparation in real time",
+      "chinese": "我相信我准备的内容会接得上。",
+      "transliteration": "Wǒ xiāngxìn wǒ zhǔnbèi de nèiróng huì jiē dé shàng.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "Wait, I'll look it up slowly",
+      "chinese": "等等，我慢慢查一下",
+      "transliteration": "Děngděng, wǒ mànman chá yíxià",
+      "category": "Patience",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "No rush, let me catch up",
+      "chinese": "不急，我先跟上来",
+      "transliteration": "Bú jí, wǒ xiān gēn shànglái",
+      "category": "Patience",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "Give me a minute, please",
+      "chinese": "请给我一分钟",
+      "transliteration": "Qǐng gěi wǒ yì fēnzhōng",
+      "category": "Patience",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "I can try again, calmly",
+      "chinese": "我可以再试一次，很冷静",
+      "transliteration": "Wǒ kěyǐ zài shì yí cì, hěn lěngjìng",
+      "category": "Patience",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "Hold on, the train will arrive",
+      "chinese": "再等一下，车马上来",
+      "transliteration": "Zài děng yíxià, chē mǎshàng lái",
+      "category": "Patience",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "Let it take as long as it needs",
+      "chinese": "就让它慢慢来，没关系",
+      "transliteration": "Jiù ràng tā mànman lái, méi guānxi",
+      "category": "Patience",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "We can repeat it, step by step",
+      "chinese": "我们可以再来一遍，慢慢说",
+      "transliteration": "Wǒmen kěyǐ zài lái yí biàn, mànman shuō",
+      "category": "Patience",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "I love your laughter, truly",
+      "chinese": "我真的爱你的笑声",
+      "transliteration": "wǒ zhēn de ài nǐ de xiàoshēng",
+      "category": "Love",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "Your love makes me braver",
+      "chinese": "你的爱让我更勇敢",
+      "transliteration": "nǐ de ài ràng wǒ gèng yǒnggǎn",
+      "category": "Love",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "Let me water your hope",
+      "chinese": "我想慢慢浇灌你的希望",
+      "transliteration": "wǒ xiǎng màn man jiāoguàn nǐ de xīwàng",
+      "category": "Love",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "I choose you, then I relax",
+      "chinese": "我选你之后就踏实了",
+      "transliteration": "wǒ xuǎn nǐ zhī hòu jiù tàshí le",
+      "category": "Love",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "I’m proud of your soft heart",
+      "chinese": "我为你温柔的心感到骄傲",
+      "transliteration": "wǒ wèi nǐ wēnróu de xīn gǎndào jiāo'ào",
+      "category": "Love",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "I want to grow old with you",
+      "chinese": "我想和你一起慢慢变老",
+      "transliteration": "wǒ xiǎng hé nǐ yìqǐ mànman biànlǎo",
+      "category": "Love",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "I’ll keep showing up for us",
+      "chinese": "我会一直为我们的未来出现",
+      "transliteration": "wǒ huì yìzhí wèi wǒmen de wèilái chūxiàn",
+      "category": "Love",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "I drop my shoulders, now",
+      "chinese": "我放下肩膀，现在就放下。",
+      "transliteration": "wǒ fàng xià jiān bǎng, xiàn zài jiù fàng xià.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "My mind can rest between moments",
+      "chinese": "我的大脑在每个间隙休息一下。",
+      "transliteration": "wǒ de nǎo zài měi ge jiànxì xiūxi yíxià.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "I hear fear, and I slow down",
+      "chinese": "我听见害怕，但我放慢脚步。",
+      "transliteration": "wǒ tīngjiàn hàipà, dàn wǒ fàngmàn jiǎobù.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "Let your body feel safe, right here",
+      "chinese": "让身体在此刻感到安全。",
+      "transliteration": "ràng shēntǐ zài cǐkè gǎndào ānquán.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "One breath at a time, easy",
+      "chinese": "一口气一口气来，慢慢就好。",
+      "transliteration": "yì kǒu qì yì kǒu qì lái, mànmàn jiù hǎo.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "Nothing to fix in this breath",
+      "chinese": "这一口气，不需要修复什么。",
+      "transliteration": "zhè yì kǒu qì, bù xūyào xiūfù shénme.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "I return to my inner center",
+      "chinese": "我回到内在的中心。",
+      "transliteration": "wǒ huí dào nèi zài de zhōngxīn.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "Start with the hardest first",
+      "chinese": "先把最难的做了, 动力就来了。",
+      "transliteration": "xiān bǎ zuì nán de zuò le, DONG LI jiù lái le.",
+      "category": "Motivation",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "Say it before you feel ready",
+      "chinese": "先开口, 再把自己点燃。",
+      "transliteration": "xiān kāi kǒu, zài bǎ zì jǐ diǎn rán.",
+      "category": "Motivation",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "One more attempt, then stop",
+      "chinese": "再试一次, 就算赢。",
+      "transliteration": "zài shì yí cì, jiù suàn yíng.",
+      "category": "Motivation",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "Make learning your daily habit",
+      "chinese": "把学中文变成每天的习惯, 你会更稳。",
+      "transliteration": "bǎ xué zhōngwén biàn chéng měitiān de xí guàn, nǐ huì gèng wěn.",
+      "category": "Motivation",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "Use curiosity, not pressure",
+      "chinese": "带着好奇学, 动力更长久。",
+      "transliteration": "dài zhe hǎo qí xué, DONG LI gèng cháng jiǔ.",
+      "category": "Motivation",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "Ask for one clear repeat",
+      "chinese": "不懂就直接请他再说一遍。",
+      "transliteration": "bù dǒng jiù zhí jiē qǐng tā zài shuō yí biàn.",
+      "category": "Motivation",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "Talk to strangers, gently",
+      "chinese": "对陌生人也敢开口, 你会越说越有劲。",
+      "transliteration": "duì mò shēng rén yě gǎn kāi kǒu, nǐ huì yuè shuō yuè yǒu jìn.",
+      "category": "Motivation",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "Before New Year, we hang spring couplets",
+      "chinese": "过年前，我们贴春联",
+      "transliteration": "guò nián qián, wǒ men tiē CHŪN LIÁN",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "We eat zongzi on Dragon Boat Day",
+      "chinese": "端午这天，我们吃粽子",
+      "transliteration": "duān wǔ zhè tiān, wǒ men chī ZÒNG ZI",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "At Qingming, we plant little trees",
+      "chinese": "清明时，我们一起栽树纪念",
+      "transliteration": "qīng míng shí, wǒ men yì qǐ zāi shù jì niàn",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "On the first day, we visit neighbors",
+      "chinese": "大年初一，我们串门拜年",
+      "transliteration": "dà nián chū yī, wǒ men chuàn mén bài nián",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "We keep dumplings for the first bite",
+      "chinese": "吃饺子要趁早，图个好兆头",
+      "transliteration": "chī jiǎo zi yào chèn zǎo, tú gè hǎo zhào tou",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "During festivals, kids get red envelopes",
+      "chinese": "过节时，长辈给孩子红包",
+      "transliteration": "guò jié shí, zhǎng bèi gěi hái zi HÓNG BĀO",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "We make tea mooncakes with friends",
+      "chinese": "中秋前后，我们一起包月饼",
+      "transliteration": "zhōng qiū qián hòu, wǒ men yì qǐ bāo yuè bǐng",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-21T07:55:22.935232"
     }
   ],
-  "last_updated": "2026-12-20T07:07:23.355348"
+  "last_updated": "2026-12-21T07:55:22.935232"
 }
