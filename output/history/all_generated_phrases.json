@@ -40823,7 +40823,399 @@
       "transliteration": "zhōng qiū qián hòu, wǒ men yì qǐ bāo yuè bǐng",
       "category": "Cultural Traditions",
       "generated_at": "2026-12-21T07:55:22.935232"
+    },
+    {
+      "english": "Treat setbacks like data, not destiny",
+      "chinese": "把挫折当数据，不当命运",
+      "transliteration": "Bǎ cuòzhé dāng shùjù, bú dāng mìngyùn",
+      "category": "Perseverance",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "One more rep, even quietly",
+      "chinese": "再做一组, 哪怕很轻",
+      "transliteration": "Zài zuò yí zǔ, nǎihǎng hěn qīng",
+      "category": "Perseverance",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Keep moving, even if messy",
+      "chinese": "继续前进, 就算有点乱也行",
+      "transliteration": "Jìxù qiánjìn, jiùsuàn yǒudiǎn luàn yě xíng",
+      "category": "Perseverance",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Show up, then judge later",
+      "chinese": "先到场, 再去评判",
+      "transliteration": "Xiān dào chǎng, zài qù píngpàn",
+      "category": "Perseverance",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "When tired, shorten the session",
+      "chinese": "累了就缩短时间, 但别停",
+      "transliteration": "Lèi le jiù suōduǎn shíjiān, dàn bié tíng",
+      "category": "Perseverance",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Ask, what’s the next tiny step",
+      "chinese": "先问下一步是什么小动作",
+      "transliteration": "Xiān wèn xià yíbù shì shénme xiǎo dòngzuò",
+      "category": "Perseverance",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Consistency beats heroic bursts",
+      "chinese": "稳定赢过一时的猛劲",
+      "transliteration": "Wěndìng yíng guò yìshí de měngjìn",
+      "category": "Perseverance",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Is it near here?",
+      "chinese": "离这儿近吗？",
+      "transliteration": "Lí zhèr jìn ma?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Which side is the station on?",
+      "chinese": "车站在这条路的哪一边？",
+      "transliteration": "Chēzhàn zài zhè tiáo lù de nǎ yì biān?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Does this street go downtown?",
+      "chinese": "这条路通市中心吗？",
+      "transliteration": "Zhè tiáo lù tōng shì zhōngxīn ma?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "How many stops is it?",
+      "chinese": "要坐几站？",
+      "transliteration": "Yào zuò jǐ zhàn?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Can I park here nearby?",
+      "chinese": "附近有停车位吗？",
+      "transliteration": "Fùjìn yǒu tíngchē wèi ma?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "How do I reach the bank?",
+      "chinese": "我要怎么去那家银行？",
+      "transliteration": "Wǒ yào zěnme qù nà jiā yínháng?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Is there a pedestrian crossing?",
+      "chinese": "这附近有斑马线吗？",
+      "transliteration": "Zhè fùjìn yǒu bān mǎ xiàn ma?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "How spicy is this dish?",
+      "chinese": "这道菜有多辣？",
+      "transliteration": "Zhè dào cài yǒu duō LÀ?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "No chili oil, please.",
+      "chinese": "不要辣椒油，谢谢。",
+      "transliteration": "BÚyào LÀjiāo yóu, xièxie.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Can I get it without onions?",
+      "chinese": "请不要放洋葱。",
+      "transliteration": "Qǐng bùyào fàng yángcōng.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Is there a wait for this?",
+      "chinese": "这个需要等多久？",
+      "transliteration": "Zhège xūyào děng duōjiǔ?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Do you have allergy-safe options?",
+      "chinese": "你们有过敏的替代选择吗？",
+      "transliteration": "Nǐmen yǒu guòmǐn de tìdài xuǎnzé ma?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "I need gluten-free, again.",
+      "chinese": "我需要不含麸质的。",
+      "transliteration": "Wǒ xūyào bù hán fūzhì de.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Can I get chopsticks, please?",
+      "chinese": "可以给我筷子吗？",
+      "transliteration": "Kěyǐ gěi wǒ kuàizi ma?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Yes, and we can move faster.",
+      "chinese": "对，而且我们可以快点推进。",
+      "transliteration": "Duì, érqiě wǒmen kěyǐ kuài diǎn tuījìn.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "I hear you, but I still doubt.",
+      "chinese": "我明白你的意思, 但我还是有点怀疑。",
+      "transliteration": "Wǒ míngbái nǐ de yìsi, dàn wǒ háishì yǒudiǎn huáiyí.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "I’m not against it, though.",
+      "chinese": "我倒不是反对, 只是有顾虑。",
+      "transliteration": "Wǒ dào búshì fǎnduì, zhǐshì yǒu gùlǜ.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Let’s keep your plan as-is.",
+      "chinese": "咱们就按你的计划来, 不用改。",
+      "transliteration": "Zánmen jiù àn nǐ de jìhuà lái, bú yòng gǎi.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "I agree, because it’s practical.",
+      "chinese": "我同意, 因为这样更实用。",
+      "transliteration": "Wǒ tóngyì, yīnwèi zhèyàng gèng shíyòng.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "I’m in favor, but not today.",
+      "chinese": "我赞成, 但今天先不做。",
+      "transliteration": "Wǒ zànchéng, dàn jīntiān xiān bú zuò.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "We can compromise on the details.",
+      "chinese": "细节上我们可以折中一下。",
+      "transliteration": "Xìjié shàng wǒmen kěyǐ zhézhōng yíxià.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Where’s my gate exactly?",
+      "chinese": "我的登机口在什么地方？",
+      "transliteration": "Wǒ de dēngjīkǒu zài shénme dìfang?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Is there a lounge nearby?",
+      "chinese": "附近有贵宾休息室吗？",
+      "transliteration": "Fùjìn yǒu guìbīn xiūxīshì ma?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "I need wheelchair assistance.",
+      "chinese": "我需要轮椅协助。",
+      "transliteration": "Wǒ xūyào lúnyǐ xiézhù.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Can I get a baggage tag?",
+      "chinese": "我可以领行李牌吗？",
+      "transliteration": "Wǒ kěyǐ lǐng xínglǐ pái ma?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "How do I find my terminal?",
+      "chinese": "我怎么去找航站楼？",
+      "transliteration": "Wǒ zěnme qù zhǎo hángzhanlóu?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Where is the security check?",
+      "chinese": "安检在哪里？",
+      "transliteration": "Ānjiǎn zài nǎlǐ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Do I need to remove shoes?",
+      "chinese": "安检要脱鞋吗？",
+      "transliteration": "Ānjiǎn yào tuō xié ma?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Choose one honest step forward",
+      "chinese": "选一个诚实的下一步，朝前走。",
+      "transliteration": "XUAN YI GE CHENGSHI DE XIA YI BU, CHAO QIAN ZOU.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Let mistakes teach, then release",
+      "chinese": "犯错就是上课, 学会就放下。",
+      "transliteration": "FANCUO JIU SHI SHANGKE, XUEHUI JIU FANGXIA.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Make room for a fresh start",
+      "chinese": "给自己留点空间，重新开始。",
+      "transliteration": "GEI ZIJI LIU DIAN KONGJIAN, CHONGXIN KAISHI.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Speak kindly, even when annoyed",
+      "chinese": "烦也好, 话说温柔一点。",
+      "transliteration": "FAN YE HAO, HUA SHUO WENROU YI DIAN.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Turn fear into one clear action",
+      "chinese": "把害怕拆成一步, 现在就做。",
+      "transliteration": "BA HAIPA CHAI CHENG YI BU, XIANZAI JIU ZUO.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Say no without extra explanations",
+      "chinese": "想拒绝就直接点, 不必解释太多。",
+      "transliteration": "XIANG JUJUE JIU ZHIJIE DIAN, BUBI JIESHI TAI DUO.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Ask, listen, and adjust",
+      "chinese": "先问清楚, 再听明白, 最后调整。",
+      "transliteration": "XIAN WEN QINGCHU, ZAI TING MINGBAI, ZUIHOU DIAOZHENG.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "What are the top deliverables first?",
+      "chinese": "最先要交付的重点是什么？",
+      "transliteration": "Zuì xiān yào jiāo fù de zhòng diǎn shì shén me?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Let’s list dependencies, early.",
+      "chinese": "我们先把依赖关系列出来。",
+      "transliteration": "Wǒ men xiān bǎ yī lài guān xì liè chū lái.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Which tasks can run in parallel?",
+      "chinese": "哪些任务可以并行推进？",
+      "transliteration": "Nǎ xiē rèn wu kě yǐ bìng xíng tuī jìn?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "How do we handle late starts?",
+      "chinese": "晚一点开始也要怎么补？",
+      "transliteration": "Wǎn yì diǎn kāi shǐ yě yào zěn me bǔ?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "When is the earliest workable deadline?",
+      "chinese": "最早能接受的截止日期是什么时候？",
+      "transliteration": "Zuì zǎo néng jiē shòu de jié zhǐ rì qī shì shén me shí hou?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Let’s confirm scope, not just tasks.",
+      "chinese": "我们先把范围确认清楚。",
+      "transliteration": "Wǒ men xiān bǎ fān wéi quē rèn qīng chǔ.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Do we need a kickoff meeting?",
+      "chinese": "我们要不要安排一个启动会？",
+      "transliteration": "Wǒ men yào bù yào ān pái yí gè qǐ dòng huì?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "I brought balloons for the table.",
+      "chinese": "我带了气球，放在桌上。",
+      "transliteration": "Wǒ dài le qì qiú, fàng zài zhuō shàng.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Let me check the guest list.",
+      "chinese": "我去看看宾客名单。",
+      "transliteration": "Wǒ qù kàn kàn bīn kè míng dān.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Does anyone need a coat rack?",
+      "chinese": "有人需要挂外套的地方吗？",
+      "transliteration": "Yǒu rén xū yào guà wài tào de dì fāng ma?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Can we start with warm greetings?",
+      "chinese": "我们先互相问候一下吧。",
+      "transliteration": "Wǒ men xiān hù xiāng wèn hòu yí xià ba.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "I saved the best seat for you.",
+      "chinese": "我把最好的位置给你留着。",
+      "transliteration": "Wǒ bǎ zuì hǎo de wèi zhì gěi nǐ liú zhe.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Now everyone, find your table!",
+      "chinese": "大家现在找一下自己的桌位。",
+      "transliteration": "Dà jiā xiàn zài zhǎo yí xià zì jǐ de zhuō wèi.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Should we do a quick countdown?",
+      "chinese": "要不要来个小倒计时？",
+      "transliteration": "Yào bù yào lái ge xiǎo dào jì shí?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-22T07:59:08.016391"
     }
   ],
-  "last_updated": "2026-12-21T07:55:22.935232"
+  "last_updated": "2026-12-22T07:59:08.016391"
 }
