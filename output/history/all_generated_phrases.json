@@ -41215,7 +41215,399 @@
       "transliteration": "Yào bù yào lái ge xiǎo dào jì shí?",
       "category": "Celebrations & Parties",
       "generated_at": "2026-12-22T07:59:08.016391"
+    },
+    {
+      "english": "Make your day a playground.",
+      "chinese": "把今天变成你的游乐场。",
+      "transliteration": "bǎ jīntiān biàn chéng nǐ de yóulèchǎng",
+      "category": "Creativity",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Start with a silly question.",
+      "chinese": "先从一个傻问题开始。",
+      "transliteration": "xiān cóng yī gè shǎ wèn tí kāi shǐ",
+      "category": "Creativity",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Pretend you’re teaching this to a kid.",
+      "chinese": "假装你在教一个小孩子。",
+      "transliteration": "jiǎzhuāng nǐ zài jiāo yí gè xiǎo háizi",
+      "category": "Creativity",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Write the opposite of what you feel.",
+      "chinese": "把你此刻的感受写成反面。",
+      "transliteration": "bǎ nǐ cǐkè de gǎnshòu xiě chéng fǎnmiàn",
+      "category": "Creativity",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Collect weird metaphors from anywhere.",
+      "chinese": "到处搜集怪比喻。",
+      "transliteration": "dào chù sōují guài bǐyù",
+      "category": "Creativity",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Change one word in your title.",
+      "chinese": "给标题换掉一个词。",
+      "transliteration": "gěi biāotí huàn diào yí gè cí",
+      "category": "Creativity",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Say it faster, then make it sweeter.",
+      "chinese": "先说快一点，再说得更甜一点。",
+      "transliteration": "xiān shuō kuài yīdiǎn, zài shuō de gèng tián yīdiǎn",
+      "category": "Creativity",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Let your breath anchor you",
+      "chinese": "让呼吸把你稳住",
+      "transliteration": "Rang hu xi ba ni wen zhu",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Feel the floor holding you",
+      "chinese": "感受脚下的地面托住你",
+      "transliteration": "Gan shou jiao xia de di mian tuo zhu ni",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Unfold your chest, gently",
+      "chinese": "把胸口轻轻打开",
+      "transliteration": "Ba xiong kou qing qing da kai",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Relax your grip on the moment",
+      "chinese": "放松对当下的抓紧",
+      "transliteration": "Fang song dui dang xia de zhua jin",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Notice your breath's temperature",
+      "chinese": "留意呼吸的冷暖",
+      "transliteration": "Liu yi hu xi de leng nuan",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Feel your collarbones widen",
+      "chinese": "感受锁骨微微打开",
+      "transliteration": "Gan shou suo gu wei wei da kai",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Soften your shoulders with a sigh",
+      "chinese": "用一声轻叹让肩膀放松",
+      "transliteration": "Yong yi sheng qing tan rang jian bang fang song",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "I hold steady under pressure.",
+      "chinese": "我在压力下也稳住自己。",
+      "transliteration": "Wo ZAI ya li ya shi ye wen zhu zi ji.",
+      "category": "Strength",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "I can slow down, stay strong.",
+      "chinese": "我可以慢一点，但依然强硬。",
+      "transliteration": "Wo ke yi MAN yi dian, dan yi ran qiang ying.",
+      "category": "Strength",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "I finish the hard part first.",
+      "chinese": "我先把最难的部分做完。",
+      "transliteration": "Wo xian ba zui nan de bu fen zuo wan.",
+      "category": "Strength",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "I breathe, then choose my next move.",
+      "chinese": "我先深呼吸，再决定下一步。",
+      "transliteration": "Wo xian shen hu xi, zai jue ding xia yi bu.",
+      "category": "Strength",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "I don’t let fear drive.",
+      "chinese": "我不让害怕掌舵。",
+      "transliteration": "Wo bu rang hai pa zhang tuo.",
+      "category": "Strength",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "I ask for help when needed.",
+      "chinese": "需要的时候我就开口求助。",
+      "transliteration": "Xu yao de shi hou wo jiu kai kou qiu zhu.",
+      "category": "Strength",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "I turn stress into simple steps.",
+      "chinese": "我把压力拆成很小的步骤。",
+      "transliteration": "Wo ba ya li chai cheng hen xiao de bu zhou.",
+      "category": "Strength",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Do you have free parking here?",
+      "chinese": "你们这里有免费停车吗？",
+      "transliteration": "Nǐmen zhèlǐ yǒu MIÁNFèi tíngchē ma?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Can I request a quiet floor?",
+      "chinese": "我可以换到安静楼层吗？",
+      "transliteration": "Wǒ kěyǐ huàn dào ānjìng lóucéng ma?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Could I get a wake-up call?",
+      "chinese": "可以帮我安排叫醒服务吗？",
+      "transliteration": "Kěyǐ bāng wǒ ānpái jiàoxǐng fúwù ma?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Do you have an elevator?",
+      "chinese": "你们有电梯吗？",
+      "transliteration": "Nǐmen yǒu diàntī ma?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Where can I buy snacks nearby?",
+      "chinese": "附近哪里可以买零食？",
+      "transliteration": "Fùjìn nǎlǐ kěyǐ mǎi língshí?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "How do I get a taxi?",
+      "chinese": "我怎么叫出租车？",
+      "transliteration": "Wǒ zěnme jiào chūzū chē?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Can I pay cash at checkout?",
+      "chinese": "退房时可以付现金吗？",
+      "transliteration": "Tuìfáng shí kěyǐ fù xiànjīn ma?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Make it clear, then begin.",
+      "chinese": "先把目标说清楚，再开始做。",
+      "transliteration": "xiān bǎ mùbiāo shuō qīngchǔ, zài kāishǐ zuò.",
+      "category": "Purpose",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Today, focus on the outcome.",
+      "chinese": "今天就盯着结果，不分心。",
+      "transliteration": "jīntiān jiù dīngzhe jiéguǒ, bù fēnxīn.",
+      "category": "Purpose",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Turn your goal into momentum.",
+      "chinese": "把目标变成行动的推力。",
+      "transliteration": "bǎ mùbiāo biàn chéng xíngdòng de tuīlì.",
+      "category": "Purpose",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Pick one target, ignore the rest.",
+      "chinese": "只选一个目标，其他先放一边。",
+      "transliteration": "zhǐ xuǎn yí gè mùbiāo, qítā xiān fàng yì biān.",
+      "category": "Purpose",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Ask, what moves the needle?",
+      "chinese": "先问一句，什么最能推动进展？",
+      "transliteration": "xiān wèn yí jù, shénme zuì néng tuīdòng jìnzhǎn?",
+      "category": "Purpose",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Set the bar, then track it.",
+      "chinese": "把标准立起来，再跟踪完成情况。",
+      "transliteration": "bǎ biāozhǔn lì qǐlái, zài gēnzōng wánchéng qíngkuàng.",
+      "category": "Purpose",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Keep my goal in my pocket.",
+      "chinese": "把目标记在随身的小本子上。",
+      "transliteration": "bǎ mùbiāo jì zài suíshēn de xiǎo běnzǐ shàng.",
+      "category": "Purpose",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Can we confirm the conference call link?",
+      "chinese": "我们能确认一下电话会议链接吗？",
+      "transliteration": "Wǒmen néng què rèn yī xià diàn huà huì yì liàn jiē ma?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "I just joined, sorry for the delay.",
+      "chinese": "我刚进来，抱歉来晚了。",
+      "transliteration": "Wǒ gāng jìn lái, bào qiàn lái wǎn le.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Who owns this project in your team?",
+      "chinese": "你们团队里谁负责这个项目？",
+      "transliteration": "Nǐmen tuán duì lǐ shuí fù zé zhè ge xiàng mù?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "I will send minutes right after.",
+      "chinese": "我会在会后马上发会议纪要。",
+      "transliteration": "Wǒ huì zài huì hòu mǎ shàng fā huì yì jì yáo.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Please add me to the chain.",
+      "chinese": "请把我加到这个邮件线程里。",
+      "transliteration": "Qǐng bǎ wǒ jiā dào zhè ge yóu jiàn chuàn liú lǐ.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Could we review this one together now?",
+      "chinese": "我们现在一起看一下这份材料可以吗？",
+      "transliteration": "Wǒmen xiàn zài yì qǐ kàn yí xià zhè fèn cái liào kě yǐ ma?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "I need the shared calendar invite.",
+      "chinese": "我需要共享日历的邀请。",
+      "transliteration": "Wǒ xū yào gòng xiǎng rì lì de yāo qǐng.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "You pick the place, I pay.",
+      "chinese": "你选地方，我请客。",
+      "transliteration": "Nǐ xuǎn dìfāng, wǒ qǐng kè.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Let’s meet early, no rush.",
+      "chinese": "我们早点见面吧, 别着急。",
+      "transliteration": "Wǒmen zǎodiǎn jiànmiàn ba, bié zháojí.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Tell me what you’re craving.",
+      "chinese": "跟我说你现在想吃什么。",
+      "transliteration": "Gēn wǒ shuō nǐ xiànzài xiǎng chī shénme.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "A slow walk would be perfect.",
+      "chinese": "慢慢走走就刚刚好。",
+      "transliteration": "Mànmàn zǒuzǒu jiù gānggāng hǎo.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "I like your vibe, for real.",
+      "chinese": "我是真喜欢你这个感觉。",
+      "transliteration": "Wǒ zhēn xǐhuān nǐ zhège gǎnjué.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Want to try karaoke tonight?",
+      "chinese": "今晚一起去唱歌吧？",
+      "transliteration": "Jīn wǎn yìqǐ qù chànggē ba?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "I’m planning a sweet comeback.",
+      "chinese": "我打算给你一个甜甜的反击。",
+      "transliteration": "Wǒ dǎsuàn gěi nǐ yíge tián tián de fǎnjī.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "You check in, just because",
+      "chinese": "你会主动关心我",
+      "transliteration": "Nǐ huì zhǔdòng guānxīn wǒ",
+      "category": "Friendship",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Your friendship keeps me grounded",
+      "chinese": "你的友谊让我更踏实",
+      "transliteration": "Nǐ de yǒuyì ràng wǒ gèng tàshí",
+      "category": "Friendship",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "We laugh, even during messes",
+      "chinese": "不管多乱，我们都能笑出来",
+      "transliteration": "Bùguǎn duō luàn, wǒmen dōu néng xiào chūlái",
+      "category": "Friendship",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Thanks for listening without fixing",
+      "chinese": "谢谢你听我说话，不急着给建议",
+      "transliteration": "Xièxie nǐ tīng wǒ shuōhuà, bù jí zhe gěi jiànyì",
+      "category": "Friendship",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "You tell me the truth, gently",
+      "chinese": "你跟我说真话，却很温柔",
+      "transliteration": "Nǐ gēn wǒ shuō zhēn huà, què hěn wēnróu",
+      "category": "Friendship",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "You remember the little details",
+      "chinese": "你会记得那些小细节",
+      "transliteration": "Nǐ huì jìde nàxiē xiǎo xìjié",
+      "category": "Friendship",
+      "generated_at": "2026-12-23T07:52:52.230325"
+    },
+    {
+      "english": "Let’s stay close, even busy days",
+      "chinese": "忙的时候也别疏远我们",
+      "transliteration": "Máng de shíhou yě bié shūyuǎn wǒmen",
+      "category": "Friendship",
+      "generated_at": "2026-12-23T07:52:52.230325"
     }
   ],
-  "last_updated": "2026-12-22T07:59:08.016391"
+  "last_updated": "2026-12-23T07:52:52.230325"
 }
