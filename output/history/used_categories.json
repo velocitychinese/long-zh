@@ -1455,7 +1455,39 @@
     {
       "category": "Doctor & Pharmacy",
       "date": "2026-12-24"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Joy",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Phone Calls & Messages",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Wisdom",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Forgiveness",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Happiness",
+      "date": "2026-12-25"
     }
   ],
-  "last_updated": "2026-12-24T07:54:35.115080"
+  "last_updated": "2026-12-25T08:07:41.918507"
 }
