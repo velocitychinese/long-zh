@@ -42391,7 +42391,399 @@
       "transliteration": "Wo xian zai xuan yi jian yong gan de xiao shi",
       "category": "Happiness",
       "generated_at": "2026-12-25T08:07:41.889753"
+    },
+    {
+      "english": "That wind is cutting through, wow.",
+      "chinese": "这风有点冷得扎人，哇。",
+      "transliteration": "Zhè fēng yǒudiǎn lěng de zhārén, wá.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Is the air hazy right now?",
+      "chinese": "现在空气有点雾霾吗？",
+      "transliteration": "Xiànzài kōngqì yǒudiǎn wùmái ma?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "I think the air feels drier.",
+      "chinese": "我觉得空气变干了。",
+      "transliteration": "Wǒ juéde kōngqì biàn gān le.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "My sinuses hate this weather.",
+      "chinese": "我鼻子受不了这种天气。",
+      "transliteration": "Wǒ bízi shòu bu liǎo zhè zhǒng tiānqì.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Do you hear that distant wind?",
+      "chinese": "你听到远处的风声了吗？",
+      "transliteration": "Nǐ tīng dào yuǎnchù de fēngshēng le ma?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Clouds are thinning out, slowly.",
+      "chinese": "云慢慢变薄了。",
+      "transliteration": "Yún mànman biàn bó le.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Looks like it might drizzle later.",
+      "chinese": "看起来一会儿可能会毛毛雨。",
+      "transliteration": "Kàn qǐlái yí huìr kěnéng huì máomáo yǔ.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Do it, then adjust",
+      "chinese": "先做，再调整。",
+      "transliteration": "Xiān zuò, zài tiáozhěng.",
+      "category": "Growth",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Growth needs uncomfortable honesty",
+      "chinese": "成长需要不舒服的诚实。",
+      "transliteration": "Chéngzhǎng xūyào bù shūfu de chéngshí.",
+      "category": "Growth",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Make space for rest guilt-free",
+      "chinese": "给休息留位置，不带罪恶感。",
+      "transliteration": "Gěi xiūxi rang wèi zhì, bù dài zuì'ègan.",
+      "category": "Growth",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Track patterns, not moods",
+      "chinese": "盯的是模式，不是情绪。",
+      "transliteration": "Dīng de shì móshì, bù shì qíngxù.",
+      "category": "Growth",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Ask, what’s the smallest fix?",
+      "chinese": "问问看，最小的修正是什么？",
+      "transliteration": "Wèn wèn kàn, zuì xiǎo de xiūzhèng shì shénme?",
+      "category": "Growth",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Practice boundaries with one person",
+      "chinese": "只对一个人练习设边界。",
+      "transliteration": "Zhǐ duì yí gè rén liànxí shè biānjiè.",
+      "category": "Growth",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Let mistakes teach you faster",
+      "chinese": "让错误来教你更快。",
+      "transliteration": "Ràng cuòwù lái jiào nǐ gèng kuài.",
+      "category": "Growth",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Tell the truth, and move forward.",
+      "chinese": "把真话说出来，然后继续往前走。",
+      "transliteration": "Bǎ zhēn huà shuō chūlái, ránhòu jìxù wǎng qián zǒu.",
+      "category": "Courage",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "I’ll speak up, even if shaky.",
+      "chinese": "我会站出来说，哪怕有点发抖。",
+      "transliteration": "Wǒ huì zhàn chūlái shuō, nǎpà yǒudiǎn fādǒu.",
+      "category": "Courage",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Pause, then choose courage.",
+      "chinese": "先停一下，再选勇气。",
+      "transliteration": "Xiān tíng yíxià, zài xuǎn yǒngqì.",
+      "category": "Courage",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "I can ask for help today.",
+      "chinese": "我今天就能开口求助。",
+      "transliteration": "Wǒ jīntiān jiù néng kāikǒu qiúzhù.",
+      "category": "Courage",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "No more pretending, I’m honest.",
+      "chinese": "不再装了，我说实话。",
+      "transliteration": "Bú zài zhuāng le, wǒ shuō shíhuà.",
+      "category": "Courage",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Do it now, after a deep breath.",
+      "chinese": "现在就做，先深呼吸一下。",
+      "transliteration": "Xiànzài jiù zuò, xiān shēn hūxī yíxià.",
+      "category": "Courage",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "I’ll be clear, not cruel.",
+      "chinese": "我会说清楚，但不伤人。",
+      "transliteration": "Wǒ huì shuō qīngchu, dàn bù shāngrén.",
+      "category": "Courage",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "How do I tap to pay?",
+      "chinese": "我怎么刷卡进站？",
+      "transliteration": "Wo zenme SHUA KA jin zhan?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Do I need a metro card?",
+      "chinese": "坐地铁一定要交通卡吗？",
+      "transliteration": "Zuo di tie yi ding yao jiao tong ka ma?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Is a student discount available?",
+      "chinese": "学生票怎么买？",
+      "transliteration": "Xue sheng piao zenme MAI?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Does this bus accept cash?",
+      "chinese": "这趟公交可以付现金吗？",
+      "transliteration": "Zhe dang gong jiao ke yi fu XIAN jin ma?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Where do I validate my pass?",
+      "chinese": "我的通票要去哪里打票？",
+      "transliteration": "Wo de tong piao yao qu na li da piao?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Can I board from the back?",
+      "chinese": "上车可以从后门吗？",
+      "transliteration": "Shang che ke yi cong hou men ma?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Does the driver stop on request?",
+      "chinese": "我要按铃才会停吗？",
+      "transliteration": "Wo yao an ling cai hui ting ma?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "I garden after work, quietly",
+      "chinese": "我下班后会在花园里种点东西，安安静静的",
+      "transliteration": "wo xiaban hou hui zai huayuan li zhong dian dongxi, an an jing jing de",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "I do sunset yoga in parks",
+      "chinese": "我会在公园做日落瑜伽",
+      "transliteration": "wo hui zai gongyuan zuo riyue yu jia",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "I bring a book to cafés",
+      "chinese": "我常带着书去咖啡馆读",
+      "transliteration": "wo chang dai zhe shu qu kafeguan du",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "I sing new songs, off-key",
+      "chinese": "我会哼唱新歌，唱得不太准也没关系",
+      "transliteration": "wo hui hengchang xin ge, chang de bu tai zhun ye mei guanxi",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "I play table tennis for laughs",
+      "chinese": "我打乒乓球，主要图个开心",
+      "transliteration": "wo da pingpang qiu, zhuyao tu ge kaixin",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "I try stand-up comedy clips",
+      "chinese": "我会看脱口秀短视频，放松一下",
+      "transliteration": "wo hui kan tuo kou xiu duan shipin, fang song yi xia",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "I cook one new side dish",
+      "chinese": "我每次都会给自己加一道新配菜",
+      "transliteration": "wo meici dou hui gei ziji jia yi dao xin pei cai",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "I brush my teeth right away.",
+      "chinese": "我马上刷牙。",
+      "transliteration": "Wo MA shang SHUA ya.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "I take a quick shower, then dry off.",
+      "chinese": "我洗个快澡，然后擦干。",
+      "transliteration": "Wo xi ge kuai zao, ran hou CA gan.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "I put on deodorant before leaving.",
+      "chinese": "我出门前先擦止汗露。",
+      "transliteration": "Wo chu men qian xian cha zhi han lu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "I choose my outfit the night before.",
+      "chinese": "我把衣服提前一晚选好。",
+      "transliteration": "Wo ba yi fu ti qian yi wan xuan hao.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "I grab my wallet and go.",
+      "chinese": "我拿上钱包就走。",
+      "transliteration": "Wo na shang qian bao jiu zou.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "I check the weather, then plan my route.",
+      "chinese": "我看看天气，然后安排路线。",
+      "transliteration": "Wo kan kan tian qi, ran hou an pai lu xian.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "I make coffee after I start the stove.",
+      "chinese": "我先开火，再煮咖啡。",
+      "transliteration": "Wo xian kai huo, zai zhu ka fei.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Pause, then steady my breathing.",
+      "chinese": "先停一下，再把呼吸放稳。",
+      "transliteration": "xiān tíng yíxià, zài bǎ hūxī fàng wěn.",
+      "category": "Balance",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "I reset my posture, quietly.",
+      "chinese": "我悄悄把姿势重新调整好。",
+      "transliteration": "wǒ qiāoqiāo bǎ zīshì chóngxīn tiáozhěng hǎo.",
+      "category": "Balance",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Give my day two speeds.",
+      "chinese": "让我的一天有两种节奏。",
+      "transliteration": "ràng wǒ de yì tiān yǒu liǎng zhǒng jiézòu.",
+      "category": "Balance",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "I choose calm, not collapse.",
+      "chinese": "我选择平静，不是崩溃。",
+      "transliteration": "wǒ xuǎnzé píngjìng, bú shì bēngkuì.",
+      "category": "Balance",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Soft eyes, strong boundaries.",
+      "chinese": "眼神柔和，边界清楚。",
+      "transliteration": "yǎnshén róuhé, biānjiè qīngchǔ.",
+      "category": "Balance",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "I take a mindful bathroom break.",
+      "chinese": "我去上个有觉察的洗手间，让自己回来。",
+      "transliteration": "wǒ qù shàng gè yǒu juéchá de xǐshǒujiān, ràng zìjǐ huílái.",
+      "category": "Balance",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "I balance intensity with patience.",
+      "chinese": "我把用力和耐心调到合适。",
+      "transliteration": "wǒ bǎ yònglì hé nàixīn diàozhì héshì.",
+      "category": "Balance",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Learn one word per real moment",
+      "chinese": "每次真实时刻，学一个新词。",
+      "transliteration": "Měi cì zhēn shí shí kè, xué yí gè xīn cí.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Use sticky notes on daily tasks",
+      "chinese": "把便签贴在你要做的事上。",
+      "transliteration": "Bǎ biǎn qiān tiē zài nǐ yào zuò de shì shàng.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Say it first, then explain it",
+      "chinese": "先说出来，再用一句话说明。",
+      "transliteration": "Xiān shuō chū lái, zài yòng yí jù huà shuō míng.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Turn doubts into simple questions",
+      "chinese": "把疑问翻成一个简单的问题。",
+      "transliteration": "Bǎ yí wèn fān chéng yí gè jiǎn dān de wèn tí.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Practice pauses, not only words",
+      "chinese": "练停顿, 让你的表达更清楚。",
+      "transliteration": "Liàn tíng dùn, ràng nǐ de biǎo dá gèng qīng chǔ.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Speak to a specific person",
+      "chinese": "对着一个人说, 就更像真的。",
+      "transliteration": "Duì zhe yí gè rén shuō, jiù gèng xiàng zhēn de.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Name your feelings in Chinese",
+      "chinese": "用中文说出你的感受。",
+      "transliteration": "Yòng zhōng wén shuō chū nǐ de gǎn shòu.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-26T07:50:58.032528"
     }
   ],
-  "last_updated": "2026-12-25T08:07:41.889753"
+  "last_updated": "2026-12-26T07:50:58.032528"
 }
