@@ -42783,7 +42783,399 @@
       "transliteration": "Yòng zhōng wén shuō chū nǐ de gǎn shòu.",
       "category": "Self Improvement",
       "generated_at": "2026-12-26T07:50:58.032528"
+    },
+    {
+      "english": "Do you have cinnamon rolls?",
+      "chinese": "你们有肉桂卷吗？",
+      "transliteration": "Nǐmen yǒu ròuguì juǎn ma?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "I want a plain bagel.",
+      "chinese": "我想要一个原味贝果。",
+      "transliteration": "Wǒ xiǎng yào yí ge yuánwèi bèiguǒ.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "Can I get butter on it?",
+      "chinese": "我可以加黄油吗？",
+      "transliteration": "Wǒ kěyǐ jiā huángyóu ma?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "What pastries are vegan today?",
+      "chinese": "今天有纯素的点心吗？",
+      "transliteration": "Jīntiān yǒu chúnsù de diǎnxin ma?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "Is the croissant flaky, not chewy?",
+      "chinese": "羊角面包会很酥脆吗？",
+      "transliteration": "Yángjiǎo miànbāo huì hěn sūcuì ma?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "Do you have a chai latte?",
+      "chinese": "你们有奶茶味的茶拿铁吗？",
+      "transliteration": "Nǐmen yǒu nǎichá wèi de chá náitiě ma?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "Can I get it less hot?",
+      "chinese": "可以稍微不那么烫吗？",
+      "transliteration": "Kěyǐ shāowēi bú nàme tàng ma?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "My child swallowed something, please help",
+      "chinese": "我孩子吞了东西，快帮帮我",
+      "transliteration": "Wo hai zi tun le dong xi, kuai bang bang wo",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "I’m choking, I can’t talk",
+      "chinese": "我噎住了，说不出话",
+      "transliteration": "Wo ye zhu le, shuo bu chu hua",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "My wound is getting red and swollen",
+      "chinese": "伤口又红又肿，越来越严重",
+      "transliteration": "Shang kou you hong you zhong, yue lai yue yan zhong",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "I got stung, my lips feel numb",
+      "chinese": "我被蜇了，嘴唇发麻",
+      "transliteration": "Wo bei zhe le, zui chun fa ma",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "My tongue is swelling, help me",
+      "chinese": "我的舌头在肿，救救我",
+      "transliteration": "Wo de she tou zai zhong, jiu jiu wo",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "My skin turned pale, I feel cold",
+      "chinese": "我脸色发白，浑身发冷",
+      "transliteration": "Wo lian se fa bai, hun shen fa leng",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "I’m having a panic attack, help",
+      "chinese": "我在恐慌发作，快帮帮我",
+      "transliteration": "Wo zai kong huang fa zuo, kuai bang bang wo",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "I feel nervous before speaking.",
+      "chinese": "我在开口前有点紧张。",
+      "transliteration": "Wo ZAI kaikou QIAN youdian JINZANG.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "My chest feels warm and soft.",
+      "chinese": "我心里暖暖的。",
+      "transliteration": "Wo xinli NUANNUAN de.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "I can't stop feeling grateful.",
+      "chinese": "我一直心怀感激。",
+      "transliteration": "Wo yizhi xinhuai ganji.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "I’m frustrated with how this works.",
+      "chinese": "我对这套做法有点挫败。",
+      "transliteration": "Wo dui zhe tao zuofa youdian CUOBai.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "I feel disappointed, but I get it.",
+      "chinese": "我有点失望，但我明白。",
+      "transliteration": "Wo youdian shiwang, dan wo mingbai.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "I’m feeling uneasy, like I’m waiting.",
+      "chinese": "我心里不踏实，像在等什么。",
+      "transliteration": "Wo xinli bu tashi, xiang zai deng shenme.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "I get shy when eyes are on me.",
+      "chinese": "别人看着我时我会害羞。",
+      "transliteration": "Bieren kan zhe wo shi wo hui haixiu.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "I slow my thoughts, gently",
+      "chinese": "我慢下思绪，轻轻的",
+      "transliteration": "wǒ màn xià sīxù, qīngqīng de",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "In and out, I feel safe",
+      "chinese": "一呼一吸，我很安全",
+      "transliteration": "yī hū yī xī, wǒ hěn ānquán",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "I release the need to control",
+      "chinese": "我放下必须掌控一切的心",
+      "transliteration": "wǒ fàngxià bìxū zhǎngkòng yīqiè de xīn",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "Let my body settle first",
+      "chinese": "先让身体安定下来",
+      "transliteration": "xiān ràng shēntǐ āndìng xiàlái",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "My breath is a quiet anchor",
+      "chinese": "我的呼吸，是安静的锚",
+      "transliteration": "wǒ de hūxī, shì ānjìng de máo",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "I soften, and the moment helps",
+      "chinese": "我放柔一点，事情就顺了",
+      "transliteration": "wǒ fàng róu yīdiǎn, shìqing jiù shùn le",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "I listen inward, no rush",
+      "chinese": "我向内倾听，不急",
+      "transliteration": "wǒ xiàng nèi qīngtīng, bù jí",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "We wear red for luck today.",
+      "chinese": "今天我们穿红色，图个好运。",
+      "transliteration": "Jīntiān wǒmen chuān HÓNGsè, tú ge hǎoYÙN.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "We say auspicious words before opening.",
+      "chinese": "开张前我们先说些吉祥话。",
+      "transliteration": "Kāizhāng qián wǒmen xiān shuō xiē JÍxiáng huà.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "At weddings, we toast the couple.",
+      "chinese": "婚礼上我们先给新人敬一杯。",
+      "transliteration": "HūnLǐ lǐ shàng wǒmen xiān gěi xīnRén jìng yì bēi.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "We share red envelopes on birthdays.",
+      "chinese": "生日那天，大家互送红包。",
+      "transliteration": "ShēngRì nà tiān, dàjiā hù sòng HÓNGbāo.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "We keep a family altar at home.",
+      "chinese": "家里有个小小的家族供台。",
+      "transliteration": "Jiālǐ yǒu ge xiǎoxiǎo de jiāZú gòngTái.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "We burn incense for a blessing.",
+      "chinese": "点香的时候，我们心里默默祈愿。",
+      "transliteration": "Diǎn xiāng de shíhou, wǒmen xīn lǐ mò mò qǐ yuàn.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "We read fortune sticks carefully.",
+      "chinese": "抽签前先把签筒摇一摇。",
+      "transliteration": "Chōu qiān qián xiān bǎ qiān Tǒng yáo yí yáo.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "I love your mind and kindness.",
+      "chinese": "我爱你的聪明和善良。",
+      "transliteration": "Wo ai ni de congming he shanli.",
+      "category": "Love",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "I fall for you, again and again.",
+      "chinese": "我总是一次次为你心动。",
+      "transliteration": "Wo zong shi yici ci wei ni xindong.",
+      "category": "Love",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "With you, love feels easy.",
+      "chinese": "有你在，爱变得很轻松。",
+      "transliteration": "You ni zai, ai bian de hen qingsong.",
+      "category": "Love",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "I’m proud of who you are.",
+      "chinese": "我为你是谁而骄傲。",
+      "transliteration": "Wo wei ni shui shi er jia'ao.",
+      "category": "Love",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "I notice you, and I care.",
+      "chinese": "我看见你，也在意你。",
+      "transliteration": "Wo kanjian ni, ye zaiyi ni.",
+      "category": "Love",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "Stay close, I’ll keep you steady.",
+      "chinese": "你留在我身边，我会让你踏实。",
+      "transliteration": "Ni liu zai wo shenbian, wo hui rang ni tashi.",
+      "category": "Love",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "Your happiness is my favorite goal.",
+      "chinese": "你的快乐，是我最想守护的目标。",
+      "transliteration": "Ni de kuai le, shi wo zui xiang shouhu de mubiao.",
+      "category": "Love",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "How do you usually greet people?",
+      "chinese": "你平时怎么跟别人打招呼？",
+      "transliteration": "Ni PING shi zen me gen bie ren da zhao hu?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "I love your accent, by the way",
+      "chinese": "顺便说一句，我很喜欢你的口音。",
+      "transliteration": "Shun bian shuo yi ju, wo HEN xi huan ni de kou yin.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "What’s your day like so far?",
+      "chinese": "你到现在过得怎么样？",
+      "transliteration": "Ni dao xian wei zhe guo de zen me yang?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "It’s nice meeting you, safe travels",
+      "chinese": "认识你很高兴，路上小心。",
+      "transliteration": "Ren shi ni HEN gao xing, lu shang xiao xin.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "Can I introduce myself briefly?",
+      "chinese": "我可以简单自我介绍吗？",
+      "transliteration": "Wo ke yi jian dan zi wo jie shao ma?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "I’m trying new places this week",
+      "chinese": "这周我想去一些新地方。",
+      "transliteration": "Zhe zhou wo xiang qu yi xie xin di fang.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "Do you mind if we talk a bit?",
+      "chinese": "你介意我们聊一会儿吗？",
+      "transliteration": "Ni jie yi wo men liao yi hui er ma?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "No rushing, I’m listening.",
+      "chinese": "不急, 我在听。",
+      "transliteration": "bù jí, wǒ zài tīng",
+      "category": "Patience",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "Let me think for a moment.",
+      "chinese": "我想一下, 你别急。",
+      "transliteration": "wǒ xiǎng yí xià, nǐ bié jí",
+      "category": "Patience",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "We can revisit this later.",
+      "chinese": "这事晚点再说也行。",
+      "transliteration": "zhè shì wǎn diǎn zài shuō yě xíng",
+      "category": "Patience",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "It’s okay to be slow today.",
+      "chinese": "今天慢一点也没关系。",
+      "transliteration": "jīn tiān màn yì diǎn yě méi guān xi",
+      "category": "Patience",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "Just one clear step at a time.",
+      "chinese": "一步一步来, 先把这个做对。",
+      "transliteration": "yī bù yī bù lái, xiān bǎ zhè gè zuò duì",
+      "category": "Patience",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "I’ll wait, even if it takes.",
+      "chinese": "我先等着, 就算要很久也行。",
+      "transliteration": "wǒ xiān děng zhe, jiù suàn yào hěn jiǔ yě xíng",
+      "category": "Patience",
+      "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "Stay patient with your own pace.",
+      "chinese": "对自己也要有耐心, 别逼太紧。",
+      "transliteration": "duì zì jǐ yě yào yǒu nài xīn, bié bī tài jǐn",
+      "category": "Patience",
+      "generated_at": "2026-12-27T07:48:09.717027"
     }
   ],
-  "last_updated": "2026-12-26T07:50:58.032528"
+  "last_updated": "2026-12-27T07:48:09.717027"
 }
