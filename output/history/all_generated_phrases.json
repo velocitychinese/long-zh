@@ -43175,7 +43175,399 @@
       "transliteration": "duì zì jǐ yě yào yǒu nài xīn, bié bī tài jǐn",
       "category": "Patience",
       "generated_at": "2026-12-27T07:48:09.717027"
+    },
+    {
+      "english": "I’ll speak up, then adjust.",
+      "chinese": "我先说出来，再调整。",
+      "transliteration": "Wo XIAN SHUO CHU LAI, zai TIAOZHENG.",
+      "category": "Confidence",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Confidence sounds like one clear sentence.",
+      "chinese": "自信就是一句说得清楚的话。",
+      "transliteration": "Zi xin JIU SHI yi JU shuo DE qingchu de hua.",
+      "category": "Confidence",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "I trust my judgment in the moment.",
+      "chinese": "我相信当下的判断。",
+      "transliteration": "Wo XIANGXIN dangxia de PANduan.",
+      "category": "Confidence",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "I can own my idea, calmly.",
+      "chinese": "我能平静地表达自己的想法。",
+      "transliteration": "Wo neng PINGJING de biao da zi ji de xiangfa.",
+      "category": "Confidence",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "I’ll be honest without overexplaining.",
+      "chinese": "我会坦诚，但不必解释太多。",
+      "transliteration": "Wo hui TANcheng, dan bu bi jieShao tai duo.",
+      "category": "Confidence",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "I don’t need to win every time.",
+      "chinese": "我不必每次都赢。",
+      "transliteration": "Wo bu bi mei ci dou ying.",
+      "category": "Confidence",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "If I misspeak, I recover.",
+      "chinese": "说错了也没关系，我能马上接回来。",
+      "transliteration": "Shuo cuo le ye mei guanxi, wo neng masha jie hui lai.",
+      "category": "Confidence",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Momentum beats mood, keep going",
+      "chinese": "动力比心情更重要, 继续前进",
+      "transliteration": "dònglì bǐ xīnqíng gèng zhòngyào, jìxù qiánjìn",
+      "category": "Motivation",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "I practice, not just think",
+      "chinese": "我练习, 不只是想",
+      "transliteration": "wǒ liànxí, bú zhǐshì xiǎng",
+      "category": "Motivation",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Say it slow, then faster",
+      "chinese": "先慢慢说, 再越说越快",
+      "transliteration": "xiān mànmàn shuō, zài yuè shuō yuè kuài",
+      "category": "Motivation",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "One more minute, that’s it",
+      "chinese": "再多一分钟, 就到这里",
+      "transliteration": "zài duō yī fēnzhōng, jiù dào zhèlǐ",
+      "category": "Motivation",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "I’ll learn from every mistake",
+      "chinese": "我从每次错误里学到东西",
+      "transliteration": "wǒ cóng měi cì cuòwù lǐ xué dào dōngxi",
+      "category": "Motivation",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Be kind to your progress",
+      "chinese": "对自己的进步温柔一点",
+      "transliteration": "duì zìjǐ de jìnbù wēnróu yìdiǎn",
+      "category": "Motivation",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Speak first, adjust as you go",
+      "chinese": "先开口说, 一边说一边调整",
+      "transliteration": "xiān kāikǒu shuō, yìbiān shuō yìbiān tiáozhěng",
+      "category": "Motivation",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "I need a visa advice desk",
+      "chinese": "我想问签证咨询窗口，在哪里？",
+      "transliteration": "Wo xiang wen qi zheng zi xun chuang kou, zai na li?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Where do I report damaged luggage?",
+      "chinese": "我行李坏了，我该去哪里报修？",
+      "transliteration": "Wo xing li huai le, wo gai qu na li bao xiu?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Can I get a boarding pass again?",
+      "chinese": "我可以再打印一张登机牌吗？",
+      "transliteration": "Wo ke yi zai da yin yi zhang deng ji pai ma?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Do I need to fill arrival cards?",
+      "chinese": "入境卡需要自己填写吗？",
+      "transliteration": "Ru jing ka xu yao zi ji tian xie ma?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Which line for Chinese customs?",
+      "chinese": "海关这边，哪条队是中国公民？",
+      "transliteration": "Hai guan zhe bian, na tiao dui shi Zhong guo gong min?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "I’m traveling with a minor child",
+      "chinese": "我带着未成年孩子，需要走哪里？",
+      "transliteration": "Wo dai zhe wei cheng nian hai zi, xu yao zou na li?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Is there a pharmacy in the terminal?",
+      "chinese": "航站楼里有药店吗？",
+      "transliteration": "Hang zhan lou li you yao dian ma?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Is this the right way to X?",
+      "chinese": "去X这边是对的吗？",
+      "transliteration": "Qù X zhè biān shì duì de ma?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Where is the nearest ATM, please?",
+      "chinese": "最近的自动取款机在哪里？",
+      "transliteration": "Zuìjìn de zìdòng qǔkuǎn jī zài nǎlǐ?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Can you point me to the station?",
+      "chinese": "你能指一下车站怎么走吗？",
+      "transliteration": "Nǐ néng zhǐ yíxià chēzhàn zěnme zǒu ma?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "I’m looking for a pharmacy nearby.",
+      "chinese": "我想找附近的药房。",
+      "transliteration": "Wǒ xiǎng zhǎo fùjìn de yàofáng.",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "What’s the quickest route on foot?",
+      "chinese": "步行最快怎么走？",
+      "transliteration": "Bùxíng zuìkuài zěnme zǒu?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Is there a shopping street nearby?",
+      "chinese": "附近有购物街吗？",
+      "transliteration": "Fùjìn yǒu gòuwù jiē ma?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "How do I enter the parking garage?",
+      "chinese": "停车场从哪里进去？",
+      "transliteration": "Tíngchēchǎng cóng nǎlǐ jìnqù?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Happy birthday, let them be first!",
+      "chinese": "生日快乐，先别急着切蛋糕。",
+      "transliteration": "Shēngrì kuàilè, xiān bié jí zhe qiē dàngāo.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Can I help with decorations?",
+      "chinese": "我可以帮忙布置一下吗？",
+      "transliteration": "Wǒ kěyǐ bāngmáng bùzhì yíxià ma?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Who brought the best snacks?",
+      "chinese": "谁带了最棒的零食？",
+      "transliteration": "Shéi dài le zuì bàng de língshí?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Let's take a quick group photo.",
+      "chinese": "我们拍张合照吧，马上来。",
+      "transliteration": "Wǒmen pāi zhāng hézhào ba, mǎshàng lái.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Cheers, thanks for inviting everyone!",
+      "chinese": "干杯，谢谢你把大家都叫来了！",
+      "transliteration": "Gānbēi, xièxie nǐ bǎ dàjiā dōu jiào lái le!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "This DJ is really getting us going.",
+      "chinese": "这DJ太会带节奏了。",
+      "transliteration": "Zhè DJ tài huì dài jiézòu le.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Mind if I pour the drinks?",
+      "chinese": "我来帮大家倒饮料，可以吗？",
+      "transliteration": "Wǒ lái bāng dàjiā dǎo yǐnliào, kěyǐ ma?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Let’s set clear success metrics",
+      "chinese": "我们把成功标准定清楚吧",
+      "transliteration": "Wo men ba cheng gong biao zhun ding qing chu ba",
+      "category": "Making Plans",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "What’s the rough order of work?",
+      "chinese": "我们先大致排一下工作顺序吧",
+      "transliteration": "Wo men xian da zhi pai yi xia gong zuo shun xu ba",
+      "category": "Making Plans",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "I’ll draft a plan, then you review",
+      "chinese": "我先做个计划草案, 然后你再看看",
+      "transliteration": "Wo xian zuo ge ji hua cao an, ran hou ni zai kan kan",
+      "category": "Making Plans",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "We need a fallback plan",
+      "chinese": "我们得准备一个备选方案",
+      "transliteration": "Wo men de zhun bei yi ge bei xuan fang an",
+      "category": "Making Plans",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Let’s decide scope and boundaries",
+      "chinese": "我们把范围和边界先谈清楚",
+      "transliteration": "Wo men ba fan wei he bian jie xian tan qing chu",
+      "category": "Making Plans",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Who needs to be consulted first?",
+      "chinese": "最先要征求谁的意见呢",
+      "transliteration": "Zui xian yao zheng qiu shui de yi jian ne",
+      "category": "Making Plans",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Can we break it into smaller steps?",
+      "chinese": "我们能把它拆成更小的步骤吗",
+      "transliteration": "Wo men neng ba ta chai cheng geng xiao de bu zhou ma",
+      "category": "Making Plans",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "What are today’s vegetarian mains?",
+      "chinese": "今天有什么素食主菜？",
+      "transliteration": "Jīntiān yǒu shénme sùshí zhǔcài?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Any homemade sauces you recommend?",
+      "chinese": "你们自制的酱料有什么推荐吗？",
+      "transliteration": "Nǐmen zìzhì de jiàngliào yǒu shénme tuījiàn ma?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Do you have rice-free options?",
+      "chinese": "可以点不配米饭的菜吗？",
+      "transliteration": "Kěyǐ diǎn bù pèi mǐfàn de cài ma?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Can I try a smaller appetizer?",
+      "chinese": "我能点份小一点的前菜吗？",
+      "transliteration": "Wǒ néng diǎn fèn xiǎo yìdiǎn de qiáncài ma?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Is the menu in English?",
+      "chinese": "菜单有英文版吗？",
+      "transliteration": "Càidān yǒu yīngwén bǎn ma?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Can we change the side dish?",
+      "chinese": "主菜的配菜可以换吗？",
+      "transliteration": "Zhǔcài de pèicài kěyǐ huàn ma?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Could I get it spicy, medium?",
+      "chinese": "给我做中辣可以吗？",
+      "transliteration": "Gěi wǒ zuò zhōng là kěyǐ ma?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Absolutely, I fully agree with you",
+      "chinese": "完全同意你的看法",
+      "transliteration": "wán quán tóng yì nǐ de kàn fa",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "I agree, especially with that part",
+      "chinese": "我同意，尤其是那一点",
+      "transliteration": "wǒ tóng yì, qí qí shì nà yì diǎn",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "That works for me, go ahead",
+      "chinese": "这个我可以，就这么办",
+      "transliteration": "zhè ge wǒ kě yǐ, jiù zhè me bàn",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "Yes, that makes sense right now",
+      "chinese": "对，这样想很合理",
+      "transliteration": "duì, zhè yàng xiǎng hěn hé lǐ",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "I’m on board, let’s proceed",
+      "chinese": "我赞成，我们可以开始",
+      "transliteration": "wǒ zàn chéng, wǒ men kě yǐ kāi shǐ",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "I don’t agree, that sounds off",
+      "chinese": "我不同意，听起来不太对",
+      "transliteration": "wǒ bù tóng yì, tīng qǐ lái bù tài duì",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-28T08:53:04.428784"
+    },
+    {
+      "english": "I get it, but I disagree",
+      "chinese": "我明白你的意思，但我不认同",
+      "transliteration": "wǒ míng bai nǐ de yì si, dàn wǒ bù rèn tóng",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-28T08:53:04.428784"
     }
   ],
-  "last_updated": "2026-12-27T07:48:09.717027"
+  "last_updated": "2026-12-28T08:53:04.428784"
 }

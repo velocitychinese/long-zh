@@ -1551,7 +1551,39 @@
     {
       "category": "Patience",
       "date": "2026-12-27"
+    },
+    {
+      "category": "Confidence",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "Motivation",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "Travel & Airport",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "Celebrations & Parties",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "Making Plans",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-28"
     }
   ],
-  "last_updated": "2026-12-27T07:48:09.744326"
+  "last_updated": "2026-12-28T08:53:04.465732"
 }
