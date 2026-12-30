@@ -43959,7 +43959,399 @@
       "transliteration": "Zhè zhīhòu wǒ fùzé gēnjìn.",
       "category": "Work & Office",
       "generated_at": "2026-12-29T08:52:13.730740"
+    },
+    {
+      "english": "I don’t quit when it’s messy.",
+      "chinese": "我不会在一团糟的时候就放弃。",
+      "transliteration": "Wǒ bú huì zài yī tuán zāo de shíhou jiù fàngqì.",
+      "category": "Strength",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "I keep my chin up, anyway.",
+      "chinese": "不管怎样，我都把下巴抬起来。",
+      "transliteration": "Bù guǎn zěnyàng, wǒ dōu bǎ xiàbā tái qǐlái.",
+      "category": "Strength",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "I ask for clarity, not control.",
+      "chinese": "我先要清楚，而不是控制别人。",
+      "transliteration": "Wǒ xiān yào qīngchu, ér bú shì kòngzhì biérén.",
+      "category": "Strength",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "I can take the hard truth.",
+      "chinese": "我能承受那些难听的真相。",
+      "transliteration": "Wǒ néng chéngshòu nàxiē nán tīng de zhēnxiàng.",
+      "category": "Strength",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "I protect my energy like money.",
+      "chinese": "我把精力看得像钱一样重要。",
+      "transliteration": "Wǒ bǎ jīnglì kàn de xiàng qián yíyàng zhòngyào.",
+      "category": "Strength",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "I stay kind, even when I’m tired.",
+      "chinese": "我累了也仍然保持善意。",
+      "transliteration": "Wǒ lèi le yě réngrán bǎochí shànyì.",
+      "category": "Strength",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "I don’t fold, I pivot.",
+      "chinese": "我不打算退缩，我会转向。",
+      "transliteration": "Wǒ bú dǎsuàn tuìsuō, wǒ huì zhuǎnxiàng.",
+      "category": "Strength",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "My goal starts with one step.",
+      "chinese": "我的目标从一步开始。",
+      "transliteration": "wo de MUBIAO cong yi bu KAI SHI.",
+      "category": "Purpose",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "I choose the next right move.",
+      "chinese": "我选择下一步正确的行动。",
+      "transliteration": "wo XUAN ZE xia yi bu ZHENG QUE de XING DONG.",
+      "category": "Purpose",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Today, I aim for progress, not perfection.",
+      "chinese": "今天我追求进步，不追求完美。",
+      "transliteration": "jin tian wo zhui qiu JIN BU, bu zhui qiu WAN MEI.",
+      "category": "Purpose",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "I commit to the simplest outcome.",
+      "chinese": "我承诺先完成最简单的结果。",
+      "transliteration": "wo CHENG NUO xian wan cheng zui jian dan de jie guo.",
+      "category": "Purpose",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Let your target guide your calendar.",
+      "chinese": "把你的目标引导你的日程。",
+      "transliteration": "ba ni de MUBIAO yin dao ni de ri cheng.",
+      "category": "Purpose",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "I adjust fast when reality shifts.",
+      "chinese": "现实变了, 我就快速调整。",
+      "transliteration": "xian shi bian le, wo jiu kuai su tiao zheng.",
+      "category": "Purpose",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Clarity first, then energy follows.",
+      "chinese": "先把目标说清楚, 能量就跟着来。",
+      "transliteration": "xian ba MUBIAO shuo qing chu, neng liang jiu gen zhe lai.",
+      "category": "Purpose",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Do I need a referral letter?",
+      "chinese": "我需要转诊单吗？",
+      "transliteration": "Wo XUyao ZHUanzhen dan ma?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "I’d like to talk to the doctor.",
+      "chinese": "我想和医生谈谈。",
+      "transliteration": "Wo xiang he yi sheng tan tan.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Can you explain my prescription?",
+      "chinese": "你能解释一下我的处方吗？",
+      "transliteration": "Ni neng jie shi yi xia wo de chu fang ma?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Is this the correct dose for me?",
+      "chinese": "这个剂量对我合适吗？",
+      "transliteration": "Zhe ge ji liang dui wo he shi ma?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "What’s the earliest time to take it?",
+      "chinese": "我最早什么时候可以吃？",
+      "transliteration": "Wo zui zao shen me shi hou ke yi chi?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Can I get a refill today?",
+      "chinese": "今天可以续开药吗？",
+      "transliteration": "Jin tian ke yi xu kai yao ma?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "How long should I keep taking it?",
+      "chinese": "我需要吃多久？",
+      "transliteration": "Wo xu yao chi duo jiu?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Let’s make the bed right now.",
+      "chinese": "我们现在就把床铺好吧。",
+      "transliteration": "Wo men XIAN ZAI jiù ba chuang pu hao ba.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "I found the missing house keys.",
+      "chinese": "我找到了丢失的家钥匙。",
+      "transliteration": "Wo ZHAO DAO le DIU SHI de jia yaoshi.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Can you set the table for lunch?",
+      "chinese": "你能把午餐桌摆好吗？",
+      "transliteration": "Ni NENG ba wu can zhuo bai hao ma?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "I’ll check the windows are locked.",
+      "chinese": "我去确认窗户都关好了。",
+      "transliteration": "Wo qu QUE REN chuang hu dou guan hao le.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Please put the mail in the tray.",
+      "chinese": "请把邮件放到收件盒里。",
+      "transliteration": "Qing ba mei jian fang dao shou jian he li.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "The air feels stuffy, let’s open up.",
+      "chinese": "空气有点闷，我们把门窗打开吧。",
+      "transliteration": "Kong qi you dian MEN, wo men ba men chuang da kai ba.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "I’ll wipe the counter before cooking.",
+      "chinese": "做饭前我先把台面擦一擦。",
+      "transliteration": "Zuo fan qian wo xian ba tai mian cha yi cha.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Steal inspiration from one overheard phrase.",
+      "chinese": "从一句听到的闲聊里偷灵感。",
+      "transliteration": "cóng yì jù tīng dào de xián liáo lǐ tōu línggǎn",
+      "category": "Inspiration",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Pause, then write what you feel.",
+      "chinese": "停一下，再写下你的感受。",
+      "transliteration": "tíng yí xià, zài xiě xià nǐ de gǎnshòu",
+      "category": "Inspiration",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Give your idea a bold name.",
+      "chinese": "给你的点子起个响亮的名字。",
+      "transliteration": "gěi nǐ de diǎnzi qǐ gè xiǎngliàng de míngzi",
+      "category": "Inspiration",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "When stuck, switch from thinking to doing.",
+      "chinese": "卡住了就别想太多，直接做。",
+      "transliteration": "kǎ zhù le jiù bié xiǎng tài duō, zhíjiē zuò",
+      "category": "Inspiration",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Ask, what would make this fun?",
+      "chinese": "想想看，怎样才能更好玩。",
+      "transliteration": "xiǎng xiǎng kàn, zěnyàng cái néng gèng hǎo wán",
+      "category": "Inspiration",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Read it again, but slower.",
+      "chinese": "再读一遍，放慢一点。",
+      "transliteration": "zài dú yí biàn, fàng màn yì diǎn",
+      "category": "Inspiration",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Turn one worry into a question.",
+      "chinese": "把一个担心改写成一个问题。",
+      "transliteration": "bǎ yí gè dānxīn gǎixiě chéng yí gè wèntí",
+      "category": "Inspiration",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "I handle setbacks, then continue.",
+      "chinese": "我会应对挫折，然后继续前进。",
+      "transliteration": "Wo hui yìngduì cuòzhé, ránhòu jìxù qiánjìn.",
+      "category": "Success",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Success is built in minutes, daily.",
+      "chinese": "成功来自每天的每一分钟积累。",
+      "transliteration": "Chénggōng láizì měitiān de měi yí fēnzhōng jīlěi.",
+      "category": "Success",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "I ask for help, fast.",
+      "chinese": "我马上去求助，别硬扛。",
+      "transliteration": "Wo mǎshàng qù qiúzhù, bié yìng káng.",
+      "category": "Success",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "I turn deadlines into my advantage.",
+      "chinese": "我把截止日期变成我的优势。",
+      "transliteration": "Wo bǎ jiézhǐ rìqī biànchéng wǒ de yōushì.",
+      "category": "Success",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "I practice, even when nobody sees.",
+      "chinese": "我练习，就算没人看见。",
+      "transliteration": "Wo liànxí, jiùsuàn méi rén kànjiàn.",
+      "category": "Success",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Small wins stack up, quietly.",
+      "chinese": "小小的胜利会悄悄叠加。",
+      "transliteration": "Xiǎoxiǎo de shènglì huì qiāoqiāo diéjiā.",
+      "category": "Success",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Today I choose courage over comfort.",
+      "chinese": "今天我选勇气，不选舒适。",
+      "transliteration": "Jīntiān wo xuǎn yǒngqì, bú xuǎn shūshì.",
+      "category": "Success",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Hope, but keep moving anyway.",
+      "chinese": "怀着希望，也继续往前走。",
+      "transliteration": "Huáizhe xīwàng, yě jìxù wǎng qián zǒu.",
+      "category": "Hope",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "I ask for hope, calmly.",
+      "chinese": "我学着安静地去希望。",
+      "transliteration": "Wǒ xuézhe ānjìng de qù xīwàng.",
+      "category": "Hope",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Hope shows up in small wins.",
+      "chinese": "希望会在小小胜利里出现。",
+      "transliteration": "Xīwàng huì zài xiǎoxiǎo shènglì lǐ chūxiàn.",
+      "category": "Hope",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "I let hope sit with me.",
+      "chinese": "我允许希望陪我待一会儿。",
+      "transliteration": "Wǒ yǔnxǔ xīwàng péi wǒ dài yì huìr.",
+      "category": "Hope",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "I can rebuild my day with hope.",
+      "chinese": "我用希望把今天一点点重建起来。",
+      "transliteration": "Wǒ yòng xīwàng bǎ jīntiān yì diǎn diǎn chóngjiàn qǐlái.",
+      "category": "Hope",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Hope means I still belong.",
+      "chinese": "有希望，就说明我还值得被爱。",
+      "transliteration": "Yǒu xīwàng, jiù shuōmíng wǒ hái zhídé bèi ài.",
+      "category": "Hope",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Even so, I choose hope again.",
+      "chinese": "就算这样，我还是选择希望。",
+      "transliteration": "Jiù suàn zhèyàng, wǒ háishì xuǎnzé xīwàng.",
+      "category": "Hope",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Do you match a competitor price?",
+      "chinese": "你们能给我比价吗，能跟竞争对手同价吗？",
+      "transliteration": "Ni men néng gěi wǒ bǐ jià ma, néng gēn jìng zhēng duì shǒu tóng jià ma?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "What discounts are available for students?",
+      "chinese": "学生买有优惠吗？",
+      "transliteration": "Xué shēng mǎi yǒu yōu huì ma?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Is there a loyalty price for members?",
+      "chinese": "会员价现在怎么拿？",
+      "transliteration": "Huì yuán jià xiàn zài zěn me ná?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Do you accept cash or card?",
+      "chinese": "你们收现金还是刷卡？",
+      "transliteration": "Ni men shōu xiàn jīn hái shì shuā kǎ?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Do prices change during busy hours?",
+      "chinese": "你们会在不同时间调价吗？",
+      "transliteration": "Ni men huì zài bù tóng shí jiān diào jià ma?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Is this price for today only?",
+      "chinese": "这价格只适用于今天吗？",
+      "transliteration": "Zhè jià gé zhǐ shì yòng yú jīn tiān ma?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Are there any limited-time promos?",
+      "chinese": "现在有没有限时活动？",
+      "transliteration": "Xiàn zài yǒu méiyǒu xiàn shí huó dòng?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-30T08:41:48.657353"
     }
   ],
-  "last_updated": "2026-12-29T08:52:13.730740"
+  "last_updated": "2026-12-30T08:41:48.657353"
 }
