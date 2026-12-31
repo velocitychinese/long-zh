@@ -44351,7 +44351,399 @@
       "transliteration": "Xiàn zài yǒu méiyǒu xiàn shí huó dòng?",
       "category": "Shopping & Prices",
       "generated_at": "2026-12-30T08:41:48.657353"
+    },
+    {
+      "english": "Can I withdraw cash here",
+      "chinese": "我可以在这里取现吗",
+      "transliteration": "Wo KEYI zai ZHE LI qu XIAN ma",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "What are your ATM fees",
+      "chinese": "你们的ATM手续费是多少",
+      "transliteration": "Ni MEN de ATM shou FEI shi duo SHAO",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Can I deposit cash at night",
+      "chinese": "晚上也能存现金吗",
+      "transliteration": "Wan SHANG ye neng cun Xian JIN ma",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "How long do transfers take",
+      "chinese": "转账一般要多久",
+      "transliteration": "Zhuan ZHANG yi BAN yao DUO JIU",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "How do I avoid foreign fees",
+      "chinese": "跨境交易怎么少收费用",
+      "transliteration": "Kua JING jiao YI zen me SHAO shou FEI",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Can I set alerts for my balance",
+      "chinese": "你能帮我开余额提醒吗",
+      "transliteration": "Ni neng bang wo kai yu E ti Xing ma",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Can I dispute a card charge",
+      "chinese": "我想对这笔刷卡收费提出异议",
+      "transliteration": "Wo xiang dui zhe bi shua KA shou FEI ti chu yi YI",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Be patient, listen all the way",
+      "chinese": "耐心一点，听完再回答",
+      "transliteration": "nài xīn yì diǎn, TĪNG wán zài huí dá",
+      "category": "Kindness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Let’s speak softly, not sharply",
+      "chinese": "咱们说话温和点，别太冲",
+      "transliteration": "zán men shuō huà wēn hé diǎn, bié tài chōng",
+      "category": "Kindness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Ask first, before you correct",
+      "chinese": "先问一句，再来指正",
+      "transliteration": "xiān wèn yí jù, zài lái zhǐ zhèng",
+      "category": "Kindness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Thank you for your time",
+      "chinese": "谢谢你愿意花时间",
+      "transliteration": "xiè xie nǐ yuàn yì huā shí jiān",
+      "category": "Kindness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "I get it, no need to explain",
+      "chinese": "我懂了, 不用再解释了",
+      "transliteration": "wǒ dǒng le, bú yòng zài jiě shì le",
+      "category": "Kindness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Your effort matters, seriously",
+      "chinese": "你的努力很重要，真的",
+      "transliteration": "nǐ de nǔ lì hěn zhòng yào, zhēn de",
+      "category": "Kindness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "I’ll help you undo that mistake",
+      "chinese": "我来帮你把这个弄好",
+      "transliteration": "wǒ lái bāng nǐ bǎ zhè ge nòng hǎo",
+      "category": "Kindness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Pause, then ask what matters.",
+      "chinese": "先停一下，再问自己什么最重要。",
+      "transliteration": "xiān tíng yíxià, zài wèn zìjǐ shénme zuì zhòngyào.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Let mistakes teach, not punish you.",
+      "chinese": "把错误当老师，不是当惩罚。",
+      "transliteration": "bǎ cuòwù dāng lǎoshī, bú shì dāng chéngfá.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Win by learning, not winning.",
+      "chinese": "真正的赢，是不断学会。",
+      "transliteration": "zhēnzhèng de yíng, shì bùduàn xuéhuì.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Choose one thing, do it fully.",
+      "chinese": "只选一件事，把它做透。",
+      "transliteration": "zhǐ xuǎn yī jiàn shì, bǎ tā zuò tòu.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Talk to calm yourself first.",
+      "chinese": "先跟自己说清楚，再去说别人。",
+      "transliteration": "xiān gēn zìjǐ shuō qīngchu, zài qù shuō biérén.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Before yes, check your real need.",
+      "chinese": "答应之前，先确认你到底想要什么。",
+      "transliteration": "dáyīng zhīqián, xiān quèrèn nǐ dàodǐ xiǎng yào shénme.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Make room for good news.",
+      "chinese": "把好消息留一席地方。",
+      "transliteration": "bǎ hǎo xiāoxi liú yī xí dìfang.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "No pain, just smart effort.",
+      "chinese": "不疼也要练出聪明的用力。",
+      "transliteration": "bu TENG ye yao LI chu QING ming de yong LI.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Set a timer, keep moving.",
+      "chinese": "定个计时器，继续往前走。",
+      "transliteration": "ding ge JI shi qi, ji xu wang qian zou.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Exhale, then relax your shoulders.",
+      "chinese": "呼气之后，肩膀放松下来。",
+      "transliteration": "hu qi zhi hou, jian bang fang song xia lai.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Today I move, not just sweat.",
+      "chinese": "今天我在运动，不只是流汗。",
+      "transliteration": "jin tian wo zai yun dong, bu zhi shi liu han.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Walk tall, breathe deep, stay steady.",
+      "chinese": "走路挺直，深呼吸，保持稳定。",
+      "transliteration": "zou lu ting zhi, shen hu xi, bao chi wen ding.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Focus on your feet, feel the ground.",
+      "chinese": "注意脚下，感受地面的支撑。",
+      "transliteration": "zhu yi jiao xia, gan shou di mian de zhi cheng.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Glutes tight, hips level through reps.",
+      "chinese": "臀大肌发力，髋部每次都保持水平。",
+      "transliteration": "tun da ji fa li, kuan bu mei ci dou bao chi shui ping.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Bro, seriously, what happened?",
+      "chinese": "哎，认真的吗，刚刚怎么回事？",
+      "transliteration": "Ei, REN zhen ma de, gang gang zen me hui shi?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "I m not buying that.",
+      "chinese": "我不信你这套。",
+      "transliteration": "Wo bu xin ni zhe tao.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "That sounds sketchy as hell.",
+      "chinese": "听着就很不靠谱。",
+      "transliteration": "Ting zhe jiu hen bu kuo pu.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "You re extra today, huh?",
+      "chinese": "你今天也太用力了吧。",
+      "transliteration": "Ni jin tian ye tai yong li le ba.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Give me a sec, I got it.",
+      "chinese": "等一下，我马上弄。",
+      "transliteration": "Deng yi xia, wo ma shang nong.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Don t make a big deal.",
+      "chinese": "别上纲上线了，行不行？",
+      "transliteration": "Bie shang gang shang xian le, xing bu xing?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "That s hilarious, I swear.",
+      "chinese": "笑死我了，真的。",
+      "transliteration": "Xiao si wo le, zhen de.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "I appreciate your steady follow-up.",
+      "chinese": "我很感激你一直在跟进。",
+      "transliteration": "Wǒ hěn gǎnjī nǐ yìzhí zài gēnjìn.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Thank you for the honest feedback.",
+      "chinese": "谢谢你给我真诚的反馈。",
+      "transliteration": "Xièxie nǐ gěi wǒ zhēnchéng de fǎkuì.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Thanks for making things clearer.",
+      "chinese": "谢谢你把事情说明白了。",
+      "transliteration": "Xièxie nǐ bǎ shìqíng shuōmíngbái le.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "I’m grateful you shared that resource.",
+      "chinese": "我很感激你分享了那个资源。",
+      "transliteration": "Wǒ hěn gǎnjī nǐ fēnxiǎng le nàgè zīyuán.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Thank you for stepping in quickly.",
+      "chinese": "谢谢你及时顶上来。",
+      "transliteration": "Xièxie nǐ jíshí dǐng shànglái.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Your help eased my workload a lot.",
+      "chinese": "你帮了我不少，轻松多了。",
+      "transliteration": "Nǐ bāng le wǒ bùshǎo, qīngsōng duō le.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Thanks for not rushing my decision.",
+      "chinese": "谢谢你没有催我做决定。",
+      "transliteration": "Xièxie nǐ méiyǒu cuī wǒ zuò juédìng.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "I let myself rest, no guilt",
+      "chinese": "我允许自己休息，毫无内疚",
+      "transliteration": "Wǒ yǔnxǔ zìjǐ xiūxi, wúháo nèijiù",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "I take one slow breath right now",
+      "chinese": "我现在做一次慢慢的呼吸",
+      "transliteration": "Wǒ xiànzài zuò yí cì màn man de hūxī",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "I celebrate small wins, quietly",
+      "chinese": "我安静地庆祝小小的胜利",
+      "transliteration": "Wǒ ānjìng de qìngzhù xiǎoxiǎo de shènglì",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "I unclutter one tiny thought",
+      "chinese": "我把一个小小的念头放下",
+      "transliteration": "Wǒ bǎ yí gè xiǎoxiǎo de niàntou fàngxià",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "My laughter is allowed today",
+      "chinese": "今天我允许自己笑出来",
+      "transliteration": "Jīntiān wǒ yǔnxǔ zìjǐ xiào chūlái",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "I step outside, even for minutes",
+      "chinese": "我走到户外去，哪怕几分钟",
+      "transliteration": "Wǒ zǒu dào hùwài qù, nǎ pà jǐ fēnzhōng",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "I choose kindness in my tone",
+      "chinese": "我在语气里选择温柔",
+      "transliteration": "Wǒ zài yǔqì lǐ xuǎnzé wēnróu",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "I forgive, then I set new rules.",
+      "chinese": "我宽恕你，然后我会立下新规则。",
+      "transliteration": "wo1 kuan3 shu4 ni3, ran2 hou4 wo3 hui4 li4 xia4 xin1 gui1 ze2.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "I forgive you, but I need space.",
+      "chinese": "我宽恕你，但我需要一点空间。",
+      "transliteration": "wo3 kuan1 shu4 ni3, dan4 wo3 xu1 yao4 yi1 dian3 kong1 jian1.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "I forgive, and I won't punish you.",
+      "chinese": "我宽恕了你，我不会再惩罚你。",
+      "transliteration": "wo3 kuan1 shu4 le5 ni3, wo3 bu4 hui4 zai4 cheng2 fa2 ni3.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "I forgive, and we can talk next time.",
+      "chinese": "我宽恕你，我们下次再谈。",
+      "transliteration": "wo3 kuan1 shu4 ni3, wo3 men xia4 ci4 zai4 tan2.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "I forgive, I trust slowly, not instantly.",
+      "chinese": "我宽恕你，我会慢慢信任，不会立刻。",
+      "transliteration": "wo3 kuan1 shu4 ni3, wo3 hui4 man4 man4 xin4 ren4, bu2 hui4 li4 ke4.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "I forgive, and I end this conversation.",
+      "chinese": "我宽恕了你，我们就到这里结束吧。",
+      "transliteration": "wo3 kuan1 shu4 le5 ni3, wo3 men jiu4 dao4 zhe4 li3 jie2 shu5 ba.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "I forgive you, no more cold silence.",
+      "chinese": "我宽恕你，不再用冷冷的沉默。",
+      "transliteration": "wo3 kuan1 shu4 ni3, bu2 zai4 yong4 leng3 leng3 de5 chen2 mo4.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-31T08:38:15.297107"
     }
   ],
-  "last_updated": "2026-12-30T08:41:48.657353"
+  "last_updated": "2026-12-31T08:38:15.297107"
 }

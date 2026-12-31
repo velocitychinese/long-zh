@@ -1647,7 +1647,39 @@
     {
       "category": "Shopping & Prices",
       "date": "2026-12-30"
+    },
+    {
+      "category": "Banking & Money",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Kindness",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Wisdom",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Happiness",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Forgiveness",
+      "date": "2026-12-31"
     }
   ],
-  "last_updated": "2026-12-30T08:41:48.693451"
+  "last_updated": "2026-12-31T08:38:15.324936"
 }
