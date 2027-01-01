@@ -44743,7 +44743,399 @@
       "transliteration": "wo3 kuan1 shu4 ni3, bu2 zai4 yong4 leng3 leng3 de5 chen2 mo4.",
       "category": "Forgiveness",
       "generated_at": "2026-12-31T08:38:15.297107"
+    },
+    {
+      "english": "Hi, can you talk for a sec?",
+      "chinese": "你好，你现在方便接电话吗？",
+      "transliteration": "Ni hao, ni xian zai fangbian jie dianhua ma?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "Sorry, wrong number, my bad.",
+      "chinese": "对不起，打错号码了。",
+      "transliteration": "Dui bu qi, da cuo hao ma le.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "Please save my number, okay?",
+      "chinese": "请把我的号码存一下，好吗？",
+      "transliteration": "Qing ba wo de hao ma cun yi xia, hao ma?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I’ll text details in a minute.",
+      "chinese": "我马上发短信把细节发给你。",
+      "transliteration": "Wo ma shang fa duan xin ba xi jie fa gei ni.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "Can you call me when free?",
+      "chinese": "你方便的时候给我回个电话吧。",
+      "transliteration": "Ni fang bian de shi hou gei wo hui ge dian hua ba.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I can’t answer, I’m in a class.",
+      "chinese": "我现在接不了电话，在上课呢。",
+      "transliteration": "Wo xian zai jie bu liao dian hua, zai shang ke ne.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "What’s your updated contact number?",
+      "chinese": "你现在的电话号码是多少？",
+      "transliteration": "Ni xian zai de dian hua hao ma shi duo shao?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I smile at nothing, still.",
+      "chinese": "我对着空气也笑了起来。",
+      "transliteration": "Wo DUI ZHE KONG QI YE XIAO LE QI LAI.",
+      "category": "Joy",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "My chest feels warm, suddenly.",
+      "chinese": "我胸口突然变得很暖。",
+      "transliteration": "Wo XIONG KOU TU RAN BIAN DE HEN NUAN.",
+      "category": "Joy",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I let the day be easy.",
+      "chinese": "我允许今天简单一点。",
+      "transliteration": "Wo YUN XU Jin TIAN Jian DAN YI DIAN.",
+      "category": "Joy",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "That tiny laugh is enough.",
+      "chinese": "这一点小笑声就够了。",
+      "transliteration": "Zhe Yi DIAN XIAO XIAO SHENG JIU GOU LE.",
+      "category": "Joy",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I choose calm, and it sticks.",
+      "chinese": "我选择平静，它就留在身边。",
+      "transliteration": "Wo Xuan ZE Ping Jing, TA JIU LIU ZAI SHEN BIAN.",
+      "category": "Joy",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I start again, joyfully.",
+      "chinese": "我重新开始, 心里很欢喜。",
+      "transliteration": "Wo CHONG XIN KAI SHI, Xin LI HEN Huan XI.",
+      "category": "Joy",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I sing while I wash dishes.",
+      "chinese": "我洗碗时哼着小歌。",
+      "transliteration": "Wo XI WAN SHI HENG ZHE XIAO GE.",
+      "category": "Joy",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "Start with one calm sentence",
+      "chinese": "先说一句很平静的话，然后再加细节。",
+      "transliteration": "Xiān shuō yí jù hěn PÍNGJÌNG de huà, ránhòu zài jiā xìjié.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "Fix one grammar pattern today",
+      "chinese": "今天就纠正一个语法点, 用它造三句。",
+      "transliteration": "Jīntiān jiù jiūzhèng yí gè yǔfǎ diǎn, yòng tā zào sān jù.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "Say it, then change the tense",
+      "chinese": "先把句子说出来, 再换一个时间。",
+      "transliteration": "Xiān bǎ jùzi shuō chūlái, zài huàn yí gè shíjiān.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "Practice invitations, not just answers",
+      "chinese": "多练邀请句, 像约朋友一起喝咖啡。",
+      "transliteration": "Duō liàn yāoqǐng jù, xiàng yuē péngyou yìqǐ hē kāfēi.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "Ask for a slower repeat",
+      "chinese": "你能不能说慢一点, 再重复一遍？",
+      "transliteration": "Nǐ néng bù néng shuō màn yìdiǎn, zài chóngxù yí biàn?",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "Use small corrections in real time",
+      "chinese": "边说边改, 别停下来。",
+      "transliteration": "Biān shuō biān gǎi, bié tíng xiàlái.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "Keep your tone friendly and clear",
+      "chinese": "语气温和一点, 让人一听就懂。",
+      "transliteration": "Yǔqì wēnhé yìdiǎn, ràng rén yí tīng jiù dǒng.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I do a quick stretch.",
+      "chinese": "我伸展一下手脚。",
+      "transliteration": "Wo shen zhan yi xia shou jiao.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I take a seat and breathe.",
+      "chinese": "我坐下来，慢慢呼吸。",
+      "transliteration": "Wo zuo xia lai, man man hu xi.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I wash my hands before eating.",
+      "chinese": "我吃饭前先洗手。",
+      "transliteration": "Wo chi fan qian xian xi shou.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I make lunch while I wait.",
+      "chinese": "我一边等，一边把午饭弄好。",
+      "transliteration": "Wo yi bian deng, yi bian ba wu fan nong hao.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I grab my charger before work.",
+      "chinese": "我出门前把充电器拿上。",
+      "transliteration": "Wo chu men qian ba chong dian qi na shang.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I check emails after I settle.",
+      "chinese": "我安顿好了再看邮件。",
+      "transliteration": "Wo an dun hao le ZAI kan you jian.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I refill my bottle with water.",
+      "chinese": "我把水杯又装满了。",
+      "transliteration": "Wo ba shui bei you zhuang man le.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "Name the fear, then act",
+      "chinese": "把害怕说出来，然后行动",
+      "transliteration": "bǎ hàipà shuō chūlái, ránhòu xíngdòng",
+      "category": "Courage",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "Keep your promise, even shaky",
+      "chinese": "哪怕发抖，也要守住承诺",
+      "transliteration": "nǎihǎo fādǒu, yě yào shǒuzhù chéngnuò",
+      "category": "Courage",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "Stay kind, still firm",
+      "chinese": "心里善良，态度要坚决",
+      "transliteration": "xīnli shànliáng, tàidù yào jiānjué",
+      "category": "Courage",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "Admit you need time",
+      "chinese": "我需要时间，现在不逞强",
+      "transliteration": "wǒ xūyào shíjiān, xiànzài bù chěngqiáng",
+      "category": "Courage",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "Step up before you feel ready",
+      "chinese": "没准备好也先顶上去",
+      "transliteration": "méi zhǔnbèi hǎo yě xiān dǐng shàngqù",
+      "category": "Courage",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "Call it out, not just avoid it",
+      "chinese": "直说问题，不要躲着",
+      "transliteration": "zhí shuō wèntí, bùyào duǒzhe",
+      "category": "Courage",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "Ask for feedback, not approval",
+      "chinese": "去要反馈，不是要认同",
+      "transliteration": "qù yào fǎnkuì, bù shì yào rèntóng",
+      "category": "Courage",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I breathe, then decide calmly.",
+      "chinese": "我先呼吸，再平静地决定。",
+      "transliteration": "Wo XIAN huXi, ZAI pingJing de jueDing.",
+      "category": "Balance",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I loosen tension before it grows.",
+      "chinese": "在它变大之前，我先放松紧绷。",
+      "transliteration": "ZAI ta bianDA zhiQian, WO xian fangSong jinBeng.",
+      "category": "Balance",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I switch from push to glide.",
+      "chinese": "我把用力变成顺滑前进。",
+      "transliteration": "Wo ba yongLi bian cheng shunHua qianJin.",
+      "category": "Balance",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "My mornings set the steady tone.",
+      "chinese": "我的早晨定下稳稳的节奏。",
+      "transliteration": "Wo de zaoChen dingXia wenWen de jieZou.",
+      "category": "Balance",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I keep my mind and body in sync.",
+      "chinese": "我让身心更同步。",
+      "transliteration": "Wo rang shenXin geng tongBu.",
+      "category": "Balance",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I balance do and let be.",
+      "chinese": "我该做的时候做，该放下的时候放下。",
+      "transliteration": "Wo gai zuo de shiHou zuo, gai fangXia de shiHou fangXia.",
+      "category": "Balance",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I don’t chase speed, I chase flow.",
+      "chinese": "我不追速度，我追的是顺畅。",
+      "transliteration": "Wo bu zhui suDu, wo zhui de shi shunChang.",
+      "category": "Balance",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "Let effort be your proof",
+      "chinese": "用努力做证据",
+      "transliteration": "yòng nǔlì zuò zhèngjù",
+      "category": "Growth",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "Grow by tiny reps, daily",
+      "chinese": "每天做一点小训练",
+      "transliteration": "měitiān zuò yìdiǎn xiǎo xùnliàn",
+      "category": "Growth",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "Slow down, then start again",
+      "chinese": "慢一点，再重新开始",
+      "transliteration": "màn yìdiǎn, zài chóngxīn kāishǐ",
+      "category": "Growth",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "Choose progress over perfect timing",
+      "chinese": "别等到刚好, 先推进",
+      "transliteration": "bié děng dào gānghǎo, xiān tuījìn",
+      "category": "Growth",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "Be kind to your learning curve",
+      "chinese": "对自己的学习曲线温柔点",
+      "transliteration": "duì zìjǐ de xuéxí qūxiàn wēnróu diǎn",
+      "category": "Growth",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "Ask, then try what you asked",
+      "chinese": "先问清楚, 再去试",
+      "transliteration": "xiān wèn qīngchu, zài qù shì",
+      "category": "Growth",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "Turn confusion into a clue",
+      "chinese": "把迷糊当线索",
+      "transliteration": "bǎ míhū dāng xiànsuǒ",
+      "category": "Growth",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I jog at sunrise for peace",
+      "chinese": "我在日出时慢跑，图个安静",
+      "transliteration": "Wo zai richu shi manpao, TUGE anjing",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I keep a travel photo journal",
+      "chinese": "我做旅行照片日记，顺手记录",
+      "transliteration": "Wo zuo lvxing zhao pian riji, Shunshou jilu",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I play mahjong with my aunt",
+      "chinese": "我跟姨妈打麻将，特别热闹",
+      "transliteration": "Wo gen yima da mahjong, TEBIE re nao",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I learn calligraphy for calm focus",
+      "chinese": "我练书法，心里更专注",
+      "transliteration": "Wo lian shufa, xinli geng zhuanzhu",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I head to the park to fly kites",
+      "chinese": "我去公园放风筝，放松一下",
+      "transliteration": "Wo qu gongyuan fang fengzheng, Fang song yixia",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I try new dumpling sauces at home",
+      "chinese": "我在家尝新饺子蘸料",
+      "transliteration": "Wo zai jia chang xin jiaozi zhanliao",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-01T08:56:19.465452"
+    },
+    {
+      "english": "I do watercolor sketches in cafés",
+      "chinese": "我在咖啡馆画水彩小草图",
+      "transliteration": "Wo zai kafeguan hua shuicai xiao caoshu",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-01T08:56:19.465452"
     }
   ],
-  "last_updated": "2026-12-31T08:38:15.297107"
+  "last_updated": "2027-01-01T08:56:19.465452"
 }
